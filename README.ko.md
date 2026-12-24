@@ -10,7 +10,7 @@
 
 <p align="center">
   <strong>Morning Star(AI晨星)</strong> — 오픈형 이중언어 SF 소설 및 세계관 프로젝트 《내일 새벽 3시 17분》.<br />
-  공식 홈페이지: <a href="https://tkwong.github.io/morning-star/">tkwong.github.io/morning-star</a>
+  공식 홈페이지: <a href="https://tkwong.github.io/morning-star/?lang=ko">tkwong.github.io/morning-star</a>
 </p>
 
 <p align="center">
@@ -20,13 +20,13 @@
 <p align="center">
   <a href="LICENSE-WORLD.md"><img alt="World CC BY-SA 4.0" src="https://img.shields.io/badge/World-CC%20BY--SA%204.0-1f6feb?style=flat&labelColor=24292f" /></a>
   <a href="LICENSE-STORY.md"><img alt="Story CC BY-NC-SA 4.0" src="https://img.shields.io/badge/Story-CC%20BY--NC--SA%204.0-2da44e?style=flat&labelColor=24292f" /></a>
-  <a href="https://tkwong.github.io/morning-star/"><img alt="Homepage" src="https://img.shields.io/badge/Homepage-GitHub%20Pages-d29922?style=flat&labelColor=24292f" /></a>
+  <a href="https://tkwong.github.io/morning-star/?lang=ko"><img alt="Homepage" src="https://img.shields.io/badge/Homepage-GitHub%20Pages-d29922?style=flat&labelColor=24292f" /></a>
   <a href="https://www.penana.com/story/236835/"><img alt="Serial Penana" src="https://img.shields.io/badge/Serial-Penana-8957e5?style=flat&labelColor=24292f" /></a>
   <a href="CONTRIBUTING.md"><img alt="PRs Welcome" src="https://img.shields.io/badge/PRs-Welcome-388bfd?style=flat&labelColor=24292f" /></a>
 </p>
 
 <p align="center">
-  <a href="https://tkwong.github.io/morning-star/">
+  <a href="https://tkwong.github.io/morning-star/?lang=ko">
     <img src="assets/homepage-preview.png" alt="Morning Star 홈페이지 미리보기" width="100%" />
   </a>
 </p>
@@ -45,7 +45,7 @@
 
 | 채널 | 링크 | 비고 |
 |---|---|---|
-| 🌐 **웹 홈페이지 & 리더** | [tkwong.github.io/morning-star](https://tkwong.github.io/morning-star/) | EN / 번체중국어 전환으로 공개 챕터 바로 읽기 |
+| 🌐 **웹 홈페이지 & 리더** | [tkwong.github.io/morning-star](https://tkwong.github.io/morning-star/?lang=ko) | 6개 언어 UI 지원 (EN / 번체 / 간체 / 일 / 한 / 스페인어), 공개 챕터 리더 |
 | 📚 **Penana 연재** | [penana.com/story/236835](https://www.penana.com/story/236835/) | 중국어(번체) 전문 연재 |
 | 🇬🇧 **영문 본편 (Repo)** | [`story/en/`](story/en/) | [Ch. 1](story/en/chapter-1.md) · [Ch. 2](story/en/chapter-2.md) |
 | 🇭🇰 **중문 본편 (Repo)** | [`story/zh/`](story/zh/) | [1장](story/zh/chapter-1.md) · [2장](story/zh/chapter-2.md) |

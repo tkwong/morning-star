@@ -10,7 +10,7 @@
 
 <p align="center">
   <strong>Morning Star（AI晨星）</strong> — オープンなバイリンガルSF小説・世界観構築プロジェクト『明日の午前3時17分』。<br />
-  公式サイト：<a href="https://tkwong.github.io/morning-star/">tkwong.github.io/morning-star</a>
+  公式サイト：<a href="https://tkwong.github.io/morning-star/?lang=ja">tkwong.github.io/morning-star</a>
 </p>
 
 <p align="center">
@@ -20,13 +20,13 @@
 <p align="center">
   <a href="LICENSE-WORLD.md"><img alt="World CC BY-SA 4.0" src="https://img.shields.io/badge/World-CC%20BY--SA%204.0-1f6feb?style=flat&labelColor=24292f" /></a>
   <a href="LICENSE-STORY.md"><img alt="Story CC BY-NC-SA 4.0" src="https://img.shields.io/badge/Story-CC%20BY--NC--SA%204.0-2da44e?style=flat&labelColor=24292f" /></a>
-  <a href="https://tkwong.github.io/morning-star/"><img alt="Homepage" src="https://img.shields.io/badge/Homepage-GitHub%20Pages-d29922?style=flat&labelColor=24292f" /></a>
+  <a href="https://tkwong.github.io/morning-star/?lang=ja"><img alt="Homepage" src="https://img.shields.io/badge/Homepage-GitHub%20Pages-d29922?style=flat&labelColor=24292f" /></a>
   <a href="https://www.penana.com/story/236835/"><img alt="Serial Penana" src="https://img.shields.io/badge/Serial-Penana-8957e5?style=flat&labelColor=24292f" /></a>
   <a href="CONTRIBUTING.md"><img alt="PRs Welcome" src="https://img.shields.io/badge/PRs-Welcome-388bfd?style=flat&labelColor=24292f" /></a>
 </p>
 
 <p align="center">
-  <a href="https://tkwong.github.io/morning-star/">
+  <a href="https://tkwong.github.io/morning-star/?lang=ja">
     <img src="assets/homepage-preview.png" alt="Morning Star ホームページプレビュー" width="100%" />
   </a>
 </p>
@@ -45,7 +45,7 @@
 
 | チャネル | リンク | 備考 |
 |---|---|---|
-| 🌐 **公式ホームページ＆リーダー** | [tkwong.github.io/morning-star](https://tkwong.github.io/morning-star/) | 英語／繁体字中国語を切り替えて既刊章を閲覧可能 |
+| 🌐 **公式ホームページ＆リーダー** | [tkwong.github.io/morning-star](https://tkwong.github.io/morning-star/?lang=ja) | 6言語UI対応（EN / 繁中 / 簡中 / 日 / 韓 / 西）、既刊章リーダー |
 | 📚 **Penana 連載** | [penana.com/story/236835](https://www.penana.com/story/236835/) | 中国語（繁体字）全文連載 |
 | 🇬🇧 **英語版本編（Repo）** | [`story/en/`](story/en/) | [Ch. 1](story/en/chapter-1.md) · [Ch. 2](story/en/chapter-2.md) |
 | 🇭🇰 **中国語版本編（Repo）** | [`story/zh/`](story/zh/) | [第1章](story/zh/chapter-1.md) · [第2章](story/zh/chapter-2.md) |

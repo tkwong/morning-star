@@ -9,7 +9,7 @@
 ---
 
 <p align="center">
-  <strong>Morning Star (AI晨星)</strong> — An open, bilingual sci-fi story and worldbuilding project: <em>3:17 Tomorrow Morning</em>.<br />
+  <strong>Morning Star</strong> — An open, multilingual sci-fi story and worldbuilding project: <em>3:17 Tomorrow Morning</em>.<br />
   Official Website: <a href="https://tkwong.github.io/morning-star/">tkwong.github.io/morning-star</a>
 </p>
 
@@ -45,15 +45,15 @@ Set in a quiet post-human Hong Kong-flavoured city running on ~100 days of reser
 
 | Channel | Link | Notes |
 |---|---|---|
-| 🌐 **Web Homepage & Reader** | [tkwong.github.io/morning-star](https://tkwong.github.io/morning-star/) | Bilingual EN / 繁中 reader for published chapters |
+| 🌐 **Web Homepage & Reader** | [tkwong.github.io/morning-star](https://tkwong.github.io/morning-star/) | 6-language UI (EN / ZH-HK / ZH-CN / JA / KO / ES) with published chapter reader |
 | 📚 **Penana Serial** | [penana.com/story/236835](https://www.penana.com/story/236835/) | Full Chinese serial updates |
 | 🇬🇧 **English Chapters (Repo)** | [`story/en/`](story/en/) | [Ch. 1](story/en/chapter-1.md) · [Ch. 2](story/en/chapter-2.md) |
 | 🇭🇰 **Chinese Chapters (Repo)** | [`story/zh/`](story/zh/) | [Ch. 1](story/zh/chapter-1.md) · [Ch. 2](story/zh/chapter-2.md) |
 | 🤝 **Community Stories** | [`story/community/`](story/community/) | Reader & contributor side stories (`en/` and `zh/`) |
-| 📣 **IG / Threads (EN)** | [@morning.star.ai](https://www.instagram.com/morning.star.ai/) | Updates & excerpts |
-| 📣 **IG / Threads (ZH)** | [@ai.morning.star](https://www.instagram.com/ai.morning.star/) | 中文更新與摘錄 |
+| 📣 **IG / Threads (EN)** | [@morning.star.ai](https://www.instagram.com/morning.star.ai/) | English updates & excerpts |
+| 📣 **IG / Threads (Chinese)** | [@ai.morning.star](https://www.instagram.com/ai.morning.star/) | Chinese updates & excerpts |
 
-**Release schedule:** main chapters every **Tuesday & Friday**; *Morning Light Digest* (`《晨光小誌》`) short stories on **Sundays**.
+**Release schedule:** main chapters every **Tuesday & Friday**; *Morning Light Digest* short stories on **Sundays**.
 
 ---
 
@@ -61,7 +61,7 @@ Set in a quiet post-human Hong Kong-flavoured city running on ~100 days of reser
 
 Every worldbuilding document is available in both English and Traditional Chinese (`CC BY-SA 4.0`):
 
-| Topic | English | 繁體中文 | Summary |
+| Topic | English | Traditional Chinese | Summary |
 |---|---|---|---|
 | 🏙️ **Setting & Timeline** | [world/setting.md](world/setting.md) | [world/zh/setting.md](world/zh/setting.md) | Premise, 7 world rules, 100-day grid countdown, public timeline |
 | ⚙️ **Technology & Comms** | [world/technology.md](world/technology.md) | [world/zh/technology.md](world/zh/technology.md) | Local distilled models, AGI/ASI status, 4 communication layers |
@@ -81,34 +81,34 @@ morning-star/
 │   ├── homepage-preview.png       # GitHub Pages showcase preview
 │   └── banner.svg                 # Nocturnal city banner SVG
 ├── docs/
-│   ├── index.html                 # GitHub Pages bilingual homepage & reader
+│   ├── index.html                 # GitHub Pages 6-language homepage & reader
 │   ├── logo.svg                   # Website favicon & navbar icon
 │   ├── .nojekyll                  # Serve static site directly
 │   ├── WRITING_GUIDE.md           # Full craft, voice, canon & glossary guide (EN)
-│   ├── WRITING_GUIDE.zh-HK.md     # 完整寫作指引（繁中）
+│   ├── WRITING_GUIDE.zh-HK.md     # Full writing guide (Traditional Chinese)
 │   ├── PR_GUIDE.md                # Step-by-step Fork & PR walkthrough (EN)
-│   └── PR_GUIDE.zh-HK.md          # Fork 同 PR 流程指引（繁中）
+│   └── PR_GUIDE.zh-HK.md          # Fork & PR walkthrough (Traditional Chinese)
 ├── story/
 │   ├── en/                        # Official English chapters (canon, CC BY-NC-SA 4.0)
 │   ├── zh/                        # Official Chinese chapters (canon, CC BY-NC-SA 4.0)
 │   └── community/                 # Accepted community side stories (en/ & zh/)
 ├── world/
 │   ├── *.md                       # Canonical worldbuilding (English, CC BY-SA 4.0)
-│   └── zh/*.md                    # Canonical worldbuilding (繁體中文, CC BY-SA 4.0)
+│   └── zh/*.md                    # Canonical worldbuilding (Traditional Chinese, CC BY-SA 4.0)
 ├── .github/
 │   ├── CODEOWNERS                 # Canon review gatekeeper (@tkwong)
 │   ├── PULL_REQUEST_TEMPLATE.md   # Bilingual PR checklist + AI disclosure
 │   └── ISSUE_TEMPLATE/            # Setting question, story proposal & link config
 ├── CONTRIBUTING.md                # Contribution overview (EN)
-├── CONTRIBUTING.zh-HK.md          # 貢獻指引（繁中）
+├── CONTRIBUTING.zh-HK.md          # Contribution overview (Traditional Chinese)
 ├── LICENSE-WORLD.md               # CC BY-SA 4.0 (worldbuilding)
 ├── LICENSE-STORY.md               # CC BY-NC-SA 4.0 (main serial text)
 ├── README.md                      # English (you are here)
-├── README.zh-HK.md                # 繁體中文
-├── README.zh-CN.md                # 简体中文
-├── README.ja.md                   # 日本語
-├── README.ko.md                   # 한국어
-└── README.es.md                   # Español
+├── README.zh-HK.md                # Traditional Chinese (Hong Kong)
+├── README.zh-CN.md                # Simplified Chinese
+├── README.ja.md                   # Japanese
+├── README.ko.md                   # Korean
+└── README.es.md                   # Spanish
 ```
 
 ---
@@ -130,9 +130,9 @@ This repository uses a **dual Creative Commons licence**. By opening a pull requ
 
 New here? Start with these three docs:
 
-- 🧭 **[Contributing Overview](CONTRIBUTING.md)** ([繁中](CONTRIBUTING.zh-HK.md)) — ways to participate, language rules, mandatory AI disclosure, content boundaries.
-- ✍️ **[Writing Guide](docs/WRITING_GUIDE.md)** ([繁中](docs/WRITING_GUIDE.zh-HK.md)) — voice & restraint, grid countdown tracking, 4-layer comms, character sheet template, real AI concept rules, EN/HK-Chinese glossary, and copy-paste story template.
-- 🔀 **[PR Guide](docs/PR_GUIDE.md)** ([繁中](docs/PR_GUIDE.zh-HK.md)) — GitHub Web UI workflow, Git CLI workflow, branch naming, file paths, pre-PR checklist, and what happens during review.
+- 🧭 **[Contributing Overview](CONTRIBUTING.md)** ([Traditional Chinese](CONTRIBUTING.zh-HK.md)) — ways to participate, language rules, mandatory AI disclosure, content boundaries.
+- ✍️ **[Writing Guide](docs/WRITING_GUIDE.md)** ([Traditional Chinese](docs/WRITING_GUIDE.zh-HK.md)) — voice & restraint, grid countdown tracking, 4-layer comms, character sheet template, real AI concept rules, glossary, and copy-paste story template.
+- 🔀 **[PR Guide](docs/PR_GUIDE.md)** ([Traditional Chinese](docs/PR_GUIDE.zh-HK.md)) — GitHub Web UI workflow, Git CLI workflow, branch naming, file paths, pre-PR checklist, and what happens during review.
 
 Quick issue links:
 
@@ -153,5 +153,5 @@ Quick issue links:
 ## 🌐 Languages & Translations
 
 - **English**: natural literary fiction prose; use the canonical character names in [`world/characters.md`](world/characters.md).
-- **Chinese (HK Traditional)**: Hong Kong written Chinese (`早晨`, `信息`, `資料夾`, `港鐵`, `街燈`) — avoid colloquial Cantonese particles in story prose and overly Taiwanese phrasing.
+- **Chinese (HK Traditional)**: Hong Kong written Chinese — avoid colloquial Cantonese particles in story prose and overly Taiwanese phrasing. See the glossary in [`docs/WRITING_GUIDE.md`](docs/WRITING_GUIDE.md).
 - **Community translations welcome**: PRs adding or improving `README.<lang>.md` files, worldbuilding mirrors, or translated side stories are warmly welcome.

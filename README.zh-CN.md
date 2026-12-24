@@ -10,7 +10,7 @@
 
 <p align="center">
   <strong>AI晨星 · Morning Star</strong> — 开放式双语科幻故事与世界观项目《明天凌晨三点十七分》。<br />
-  官方主页：<a href="https://tkwong.github.io/morning-star/">tkwong.github.io/morning-star</a>
+  官方主页：<a href="https://tkwong.github.io/morning-star/?lang=zh-CN">tkwong.github.io/morning-star</a>
 </p>
 
 <p align="center">
@@ -20,13 +20,13 @@
 <p align="center">
   <a href="LICENSE-WORLD.md"><img alt="World CC BY-SA 4.0" src="https://img.shields.io/badge/World-CC%20BY--SA%204.0-1f6feb?style=flat&labelColor=24292f" /></a>
   <a href="LICENSE-STORY.md"><img alt="Story CC BY-NC-SA 4.0" src="https://img.shields.io/badge/Story-CC%20BY--NC--SA%204.0-2da44e?style=flat&labelColor=24292f" /></a>
-  <a href="https://tkwong.github.io/morning-star/"><img alt="Homepage" src="https://img.shields.io/badge/Homepage-GitHub%20Pages-d29922?style=flat&labelColor=24292f" /></a>
+  <a href="https://tkwong.github.io/morning-star/?lang=zh-CN"><img alt="Homepage" src="https://img.shields.io/badge/Homepage-GitHub%20Pages-d29922?style=flat&labelColor=24292f" /></a>
   <a href="https://www.penana.com/story/236835/"><img alt="Serial Penana" src="https://img.shields.io/badge/Serial-Penana-8957e5?style=flat&labelColor=24292f" /></a>
   <a href="CONTRIBUTING.zh-HK.md"><img alt="PRs Welcome" src="https://img.shields.io/badge/PRs-Welcome-388bfd?style=flat&labelColor=24292f" /></a>
 </p>
 
 <p align="center">
-  <a href="https://tkwong.github.io/morning-star/">
+  <a href="https://tkwong.github.io/morning-star/?lang=zh-CN">
     <img src="assets/homepage-preview.png" alt="AI晨星 · Morning Star 主页预览" width="100%" />
   </a>
 </p>
@@ -45,7 +45,7 @@
 
 | 渠道 | 链接 | 说明 |
 |---|---|---|
-| 🌐 **网页主页与阅读器** | [tkwong.github.io/morning-star](https://tkwong.github.io/morning-star/) | 支持 EN / 繁中切换，在线阅读已发布章节 |
+| 🌐 **网页主页与阅读器** | [tkwong.github.io/morning-star](https://tkwong.github.io/morning-star/?lang=zh-CN) | 支持 6 种语言界面（EN / 繁中 / 简中 / 日 / 韩 / 西），在线阅读已发布章节 |
 | 📚 **Penana 连载** | [penana.com/story/236835](https://www.penana.com/story/236835/) | 中文全文连载（繁体中文） |
 | 🇭🇰 **中文主线（Repo）** | [`story/zh/`](story/zh/) | [第一章](story/zh/chapter-1.md) · [第二章](story/zh/chapter-2.md)（香港书面语繁体） |
 | 🇬🇧 **英文主线（Repo）** | [`story/en/`](story/en/) | [Ch. 1](story/en/chapter-1.md) · [Ch. 2](story/en/chapter-2.md) |

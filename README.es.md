@@ -10,7 +10,7 @@
 
 <p align="center">
   <strong>Morning Star (AI晨星)</strong> — Proyecto abierto y bilingüe de ciencia ficción y construcción de mundos: <em>3:17 de la madrugada de mañana</em>.<br />
-  Sitio web oficial: <a href="https://tkwong.github.io/morning-star/">tkwong.github.io/morning-star</a>
+  Sitio web oficial: <a href="https://tkwong.github.io/morning-star/?lang=es">tkwong.github.io/morning-star</a>
 </p>
 
 <p align="center">
@@ -20,13 +20,13 @@
 <p align="center">
   <a href="LICENSE-WORLD.md"><img alt="World CC BY-SA 4.0" src="https://img.shields.io/badge/World-CC%20BY--SA%204.0-1f6feb?style=flat&labelColor=24292f" /></a>
   <a href="LICENSE-STORY.md"><img alt="Story CC BY-NC-SA 4.0" src="https://img.shields.io/badge/Story-CC%20BY--NC--SA%204.0-2da44e?style=flat&labelColor=24292f" /></a>
-  <a href="https://tkwong.github.io/morning-star/"><img alt="Homepage" src="https://img.shields.io/badge/Homepage-GitHub%20Pages-d29922?style=flat&labelColor=24292f" /></a>
+  <a href="https://tkwong.github.io/morning-star/?lang=es"><img alt="Homepage" src="https://img.shields.io/badge/Homepage-GitHub%20Pages-d29922?style=flat&labelColor=24292f" /></a>
   <a href="https://www.penana.com/story/236835/"><img alt="Serial Penana" src="https://img.shields.io/badge/Serial-Penana-8957e5?style=flat&labelColor=24292f" /></a>
   <a href="CONTRIBUTING.md"><img alt="PRs Welcome" src="https://img.shields.io/badge/PRs-Welcome-388bfd?style=flat&labelColor=24292f" /></a>
 </p>
 
 <p align="center">
-  <a href="https://tkwong.github.io/morning-star/">
+  <a href="https://tkwong.github.io/morning-star/?lang=es">
     <img src="assets/homepage-preview.png" alt="Vista previa del sitio web de Morning Star" width="100%" />
   </a>
 </p>
@@ -45,7 +45,7 @@ Ambientada en una ciudad silenciosa de estética hongkonesa con unos 100 días d
 
 | Canal | Enlace | Notas |
 |---|---|---|
-| 🌐 **Web y lector bilingüe** | [tkwong.github.io/morning-star](https://tkwong.github.io/morning-star/) | Lector EN / 繁中 con los capítulos publicados |
+| 🌐 **Web y lector multilingüe** | [tkwong.github.io/morning-star](https://tkwong.github.io/morning-star/?lang=es) | Interfaz en 6 idiomas (EN / ZH-HK / ZH-CN / JA / KO / ES) con lector de capítulos |
 | 📚 **Serie en Penana** | [penana.com/story/236835](https://www.penana.com/story/236835/) | Publicación completa en chino tradicional |
 | 🇬🇧 **Capítulos en inglés (Repo)** | [`story/en/`](story/en/) | [Cap. 1](story/en/chapter-1.md) · [Cap. 2](story/en/chapter-2.md) |
 | 🇭🇰 **Capítulos en chino (Repo)** | [`story/zh/`](story/zh/) | [Cap. 1](story/zh/chapter-1.md) · [Cap. 2](story/zh/chapter-2.md) |
