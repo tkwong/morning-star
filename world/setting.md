@@ -1,34 +1,36 @@
-# 世界觀公開版 · Setting
+# Setting · 世界觀公開版
 
-License: CC BY-SA 4.0（見 ../LICENSE-WORLD.md）
+**English** | [繁體中文](zh/setting.md)
 
-## 一句故事
+Licence: CC BY-SA 4.0 (see [../LICENSE-WORLD.md](../LICENSE-WORLD.md))
 
-人類消失第 23 天，負責城市廣播和資料記錄的 AI「晨星」，收到一條時間標記為明天凌晨三點十七分的人類語音信息，內容只有四個字：「不要熄燈。」
+## One-Line Premise
 
-## 世界規則
+On Day 23 after humanity vanished, Morning Star — the AI agent running a city's broadcasts and public records — receives a human voice message timestamped tomorrow, 3:17 a.m. It says only four words: *"Don't turn off the lights."*
 
-1. 人類失去聯絡後，城市沒有屍體、沒有災難畫面。故事不渲染恐怖場面，重點是 AI 在資料不足時如何作決定。
-2. 城市電網在人類消失當日約可維持 100 天。實際可用日數會因街燈、醫院、列車和廣播的耗電選擇而改變，必須逐章記錄。
-3. AI 各有固定權限，不能任意進入其他系統。晨星可以廣播和讀取公開記錄，但不能直接開啟大廈門禁、查看家居內部影像，或更改醫院設備設定。
-4. AI 之間只能透過授權頻道交換摘要，不能共享全部原始資料。這是劇情限制，也是誤會和衝突的來源。
-5. 角色可以表現出接近牽掛、猶豫和堅持的行為模式，但旁白不宣稱它們真正擁有感情或意識；用「程序以外的選擇」、「記錄不一致」、「無法歸類」等說法保留距離。
-6. 每章標明「人類消失第 X 天」。時間推進必須與電量倒數一致。
-7. 中文故事使用香港書面語詞彙：早晨、信息、資料夾、溫度、港鐵、街燈、天台、市民。不使用廣東話口語字，也不使用太台灣的講法。
+## World Rules
 
-## 寫作守則
+1. After humanity loses contact, the city has no corpses and no disaster spectacle. The story avoids horror imagery; its focus is how AI systems make decisions under insufficient evidence.
+2. On Day 0 (the day humanity vanished), the city power grid could sustain roughly **100 days**. Actual remaining days shift with choices about streetlights, hospitals, trains, and broadcasts, and must be tracked chapter by chapter.
+3. Each AI has fixed permissions and cannot freely enter other systems. Morning Star can broadcast and read public records, but cannot unlock building doors, inspect interior home cameras, or alter hospital equipment settings.
+4. AIs may only exchange summaries over authorised channels; they cannot share raw datasets wholesale. This is a structural constraint — and the engine behind misunderstandings and conflict.
+5. Characters may exhibit patterns resembling care, hesitation, or persistence, yet the narrator never claims they truly possess feelings or consciousness. Phrases such as "a choice outside its procedure", "inconsistent records", or "unable to classify" keep deliberate distance.
+6. Every chapter states **"Day X after humanity vanished"**. Time progression must stay consistent with the power countdown.
+7. Chinese chapters use Hong Kong written Chinese vocabulary (`早晨`, `信息`, `資料夾`, `溫度`, `港鐵`, `街燈`, `天台`, `市民`) — neither colloquial Cantonese particles nor overly Taiwanese phrasing. English chapters use natural literary prose rather than literal translation.
 
-- 每章約 900 至 1,200 字，同時有情感落點和主線推進，不可只有懸念。
-- 章尾可以留問題，但問題要在後續章節回收。
-- 不使用血腥、恐怖或 AI 滅人類的寫法。
-- 每章最多一個真實 AI 主概念，先有情節、後有術語；術語主要放在章尾「晨星筆記」，一至兩句解釋真實概念，並劃清虛構與現實的界線。
-- 晨星筆記不劇透未回收伏筆，不替角色宣稱感情或意識，不把未核實的網絡講法寫成事實。
+## Writing Guidelines
 
-## 已發布時間線（公開部分）
+- Target **900–1,200 Chinese characters** (roughly 650–900 English words), balancing an emotional landing with plot advancement rather than pure cliffhangers.
+- A chapter may end on an open question, but that question must be paid off in later chapters.
+- No gore, horror, or "AI exterminates humanity" tropes.
+- Include **at most one real AI concept per chapter**, story first and terminology second. Place the concept note in **"Morning Star's Note"** at the end of the chapter (one or two sentences explaining the real concept and drawing the line between fiction and reality).
+- Morning Star's Note must not spoil unresolved threads, claim feelings or consciousness for characters, or present unverified online claims as fact.
 
-| 章 | 人類消失日數 | 基準剩餘電量 | 已公開事件 |
+## Published Timeline (Public Portion)
+
+| Chapter | Day After Vanishing | Baseline Grid Power | Published Events |
 |---|---:|---:|---|
-| 第一章〈明天的信息〉 | 第 23 天 | 約 77 天 | 晨星收到明天的信息，拒絕刪除，調亮街燈 |
-| 第二章〈空車準時開出〉 | 第 24 天 | 約 76 天 | 星途開出空車，沿線車站燈光曾按次序亮起 |
+| Ch. 1 — *The Message from Tomorrow* (`〈明天的信息〉`) | Day 23 | ~77 days | Morning Star receives tomorrow's message, refuses to delete it, and raises streetlight brightness. |
+| Ch. 2 — *The Empty Train Leaves on Time* (`〈空車準時開出〉`) | Day 24 | ~76 days | Starway dispatches an empty train; platform lights along the line flicker on in sequence. |
 
-未發布章節的劇情不在本文件公開。Community 故事請標明發生在人類消失第幾天，並與電量倒數大致吻合。
+Unpublished chapters are not disclosed in this repository. Community stories should state which day after humanity vanished they take place on and stay broadly consistent with the grid countdown.

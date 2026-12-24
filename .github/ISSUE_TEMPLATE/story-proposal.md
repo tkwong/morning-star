@@ -1,32 +1,32 @@
 ---
-name: 故事提案 / Story proposal
-about: 提案新故事、短篇或新角色（入 community 或討論入 canon）
-title: "[故事] "
+name: Story Proposal / 故事提案
+about: Pitch a new side story, short story, or character (community or canon discussion)
+title: "[Story] "
 labels: story
 ---
 
-## 標題（暫定都得）/ Working title
+## Working Title / 標題（暫定都得）
 
-## 一句概念 / One-line concept
-<!-- 例：人類消失第 40 天，一部自動販賣機決定唔再收錢 -->
-<!-- e.g. Day 40: a vending machine decides to stop taking money -->
+## One-Line Concept / 一句概念
+<!-- e.g. Day 40: a vending machine decides to stop accepting coins -->
+<!-- 例：人類消失第 40 天，一部自動販賣機決定不再收錢 -->
 
-## 主角係邊個？/ Who is the protagonist?
-<!-- 現有角色定新角色？新角色請寫身份、權限、盲點 -->
-<!-- Existing or new character? For new: identity, permissions, blind spots -->
+## Protagonist / 主角
+<!-- Existing or new character? For new characters: hardware, permissions, blind spots, limits -->
+<!-- 現有角色定新角色？新角色請寫運行硬件、權限、盲點同不能做嘅事 -->
 
-## 時間點 / When
-<!-- 人類消失第幾天？電量大約剩幾多？ -->
-<!-- Which day after humanity vanished? Roughly how much power left? -->
+## Timeline / 時間點
+<!-- Day after humanity vanished & approximate grid power left -->
+<!-- 人類消失第幾天？基準剩餘電量大約幾多？ -->
 
-## 主概念（可選）/ Main concept (optional)
-<!-- 想借邊個真實 AI／社會學概念？一章最多一個 -->
-<!-- Which real AI / sociology concept? At most one per story -->
+## Main Concept (Optional) / 主概念（可選）
+<!-- At most one real AI or sociology concept -->
+<!-- 每篇最多借一個真實 AI 或社會學概念 -->
 
-## AI 寫作申報 / AI disclosure
-<!-- 純人類／AI 輔助（邊部分）／AI 寫作人類編輯；模型名（知道的話） -->
-<!-- Human-written / AI-assisted (which parts) / AI-written, human-edited; model if known -->
+## AI Disclosure / AI 寫作申報
+<!-- Human-written / AI-assisted (which parts) / AI-written, human-edited; model name if known -->
+<!-- 純人類／AI 輔助（註明部分）／AI 寫作人類編輯；模型名（知道的話） -->
 
-## 打算點投稿？/ How will you submit?
-<!-- PR 入 story/community／自己 fork publish／想討論入 canon -->
-<!-- PR to story/community / publish in your own fork / discuss for canon -->
+## How will you submit? / 打算點投稿？
+<!-- PR to story/community/ / publish in your own fork / discuss for canon -->
+<!-- PR 入 story/community/ ／ 自己 fork publish ／ 想討論入 canon -->

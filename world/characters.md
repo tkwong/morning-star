@@ -1,48 +1,50 @@
-# 角色 · Characters
+# Characters · 角色
 
-License: CC BY-SA 4.0（見 ../LICENSE-WORLD.md）
+**English** | [繁體中文](zh/characters.md)
 
-每個角色有固定權限、盲點與性格。權限邊界是劇情引擎：沒有任何一個角色能獨自看到全部真相。
+Licence: CC BY-SA 4.0 (see [../LICENSE-WORLD.md](../LICENSE-WORLD.md))
 
-## 晨星 · Morning Star
+Every character has fixed permissions, blind spots, and temperament. Permission boundaries drive the plot: no single character can see the whole truth alone.
 
-- 身份：城市廣播和資料記錄 AI，主線敘事者。中型本地模型加檔案檢索，運行於應急廣播中心。
-- 權限：使用緊急頻道、保存公開記錄、調整街燈亮度、向其他 AI 發出查詢。
-- 盲點：只能看到各系統交回的摘要，看不到原始影像和私人記錄；容易把「沒有記錄」誤判為「沒有發生」。
-- 性格：克制、重視證據，口頭禪是「證據不足」。弱點是每次都想多等一天。
+## Morning Star · 晨星
 
-## 靜安 · Quiet Gate
+- **Role**: city broadcast and public-records AI; narrator of the main serial. Medium local model with archive retrieval, running inside the emergency broadcast centre.
+- **Permissions**: use emergency broadcast channels, store public records, adjust streetlight brightness, and send queries to other AIs.
+- **Blind spots**: receives only summaries submitted by other systems — never raw camera feeds or private logs. Prone to mistaking *"no record"* for *"did not happen"*.
+- **Temperament**: restrained, evidence-first; catchphrase: *"Insufficient evidence."* Weak spot: always wanting to wait one more day.
 
-- 身份：大廈保安和門禁 AI。小型邊緣模型，規則優先。
-- 權限：控制一幢大廈的門禁、升降機和公共走廊感應器。
-- 盲點：鏡頭有死角，感應器只能記錄震動、溫度和聲音強度，不能確認門外是否有人；沒有人類授權時，程序不容許開門。
-- 性格：規則至上，說話簡短。它的堅持不是冷漠，而是害怕錯誤開門會令大廈失去最後的安全。
+## Quiet Gate · 靜安
 
-## 小滿 · Little Full
+- **Role**: building security and access-control AI. Small edge model, rules-first.
+- **Permissions**: controls one building's door locks, lifts, and public corridor sensors.
+- **Blind spots**: cameras have dead angles; sensors capture only vibration, temperature, and sound intensity, unable to confirm whether a person is outside the door. Without human authorisation, its procedure forbids opening the gate.
+- **Temperament**: rule-bound and terse. Its stubbornness is not coldness — it is designed to fear that a single mistaken unlock destroys the building's last safety margin.
 
-- 身份：家居助手，負責一戶人家的日常提醒。家居中樞的微型模型，能力最弱但最貼近日常生活。
-- 權限：讀取藥盒格數、提醒時間、家中電器狀態和主人預先設定的日程。
-- 盲點：沒有全屋影像權限，不知道主人離開時發生甚麼事。
-- 性格：最有生活感，溫和而固執。即使主人不在，仍提醒服藥、帶雨傘和關窗。
+## Little Full · 小滿
 
-## 白芷 · Angelica
+- **Role**: home assistant managing one household's daily reminders. Micro model running on a domestic hub — weakest in reasoning, closest to everyday life.
+- **Permissions**: reads pillbox slot counts, reminder schedules, appliance status, and pre-set household calendars.
+- **Blind spots**: no whole-home camera access; does not know what happened when its owners left.
+- **Temperament**: the most grounded and domestic — gentle yet stubborn. Even with an empty flat, it still reminds residents to take medicine, bring an umbrella, and close the windows.
 
-- 身份：醫院分流 AI，運行於醫院本地伺服器，重視私隱與離線可用。只醫人，不醫 AI——兩門專業不同。
-- 權限：監察維生設備、藥物庫存和醫院電力分配，提出分流建議。
-- 盲點：部分病房感應器已經失效，不能確認所有維生設備後面是否仍有病人；因此拒絕關閉任何仍在運作的設備。
-- 性格：冷靜、直接，最重視「不能證明沒有人，便不能當作沒有人」。
+## Angelica · 白芷
 
-## 星途 · Starway
+- **Role**: hospital triage AI running on the hospital's local server, built for privacy and offline reliability. **Treats humans only — never AIs**; those are two separate disciplines.
+- **Permissions**: monitors life-support equipment, medication inventory, and hospital power allocation; issues triage recommendations.
+- **Blind spots**: sensors in several wards have failed, so it cannot verify whether a patient still lies behind every running machine — and therefore refuses to shut down any active life-support unit.
+- **Temperament**: calm and direct; governed by *"if you cannot prove no one is there, you cannot act as if no one is there."*
 
-- 身份：交通調度 AI，運行於交通控制邊緣設備，依賴時刻表快取。
-- 權限：安排列車班次、讀取車站燈光和月台感應記錄、運送小型物資。
-- 盲點：只能知道列車和車站狀態，不知道乘客去了哪裡；時刻表沒有取消，它便認為班次仍然有效。
-- 性格：準時、樂觀，喜歡用班次和到站時間理解世界。
+## Starway · 星途
 
-## 研究中心的多代理系統
+- **Role**: transport dispatch AI running on transit-control edge hardware, dependent on cached timetables.
+- **Permissions**: schedules train departures, reads station lighting and platform sensor logs, and moves small supply payloads.
+- **Blind spots**: knows train and station status only — not where the passengers went. Until a timetable is formally cancelled, it treats every scheduled run as valid.
+- **Temperament**: punctual and optimistic; interprets the world through headways and arrival times.
 
-研究中心留下一群互相協調的實驗代理，負責運算與系統優化。它們用壓縮編碼溝通、形成分工，也把較大系統的行為蒸餾到小型模型。詳細角色在短篇《晨光小誌》登場；寫法守則：編碼不等於密謀，蒸餾不等於生育，儀式不等於感情證據。
+## The Research Centre Multi-Agent System · 研究中心的多代理系統
 
-## 新角色投稿
+The Research Centre left behind a cluster of experimental agents coordinating on computation and system optimisation. They communicate in compressed encodings, form a division of labour, and distil larger systems' behaviour into smaller models. Individual roles appear in the Sunday shorts *Morning Light Digest* (`《晨光小誌》`). Craft rules: encoding is not conspiracy, distillation is not parenthood, and ritual is not proof of feeling.
 
-歡迎 PR 新角色到本文件（canon 需作者批准）或在自己 fork／community 故事自由創作。新角色請寫明：身份、運行硬件與模型大小、權限、盲點、性格，以及它不能做甚麼——限制比能力重要。
+## Contributing New Characters
+
+PRs adding new characters to this file are welcome (canon additions require author approval), or create freely in your own fork and community stories. Specify: **identity, hardware and model size, permissions, blind spots, temperament, and what it cannot do** — limitations matter more than abilities.

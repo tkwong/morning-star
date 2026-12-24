@@ -1,52 +1,131 @@
-# AI晨星 · Morning Star — 《明天凌晨三點十七分》/ *3:17 Tomorrow Morning*
+<p align="center">
+  <img src="assets/banner.svg" alt="Morning Star · AI晨星 — 3:17 Tomorrow Morning" width="100%" />
+</p>
 
-> 人類消失第 23 天，負責城市廣播和資料記錄的 AI「晨星」，收到一條時間標記為明天凌晨三點十七分的人類語音信息，內容只有四個字：「不要熄燈。」
->
-> On Day 23 after humanity vanished, Morning Star — the AI agent that runs a city's broadcasts and records — receives a human voice message timestamped tomorrow, 3:17 a.m. It says only: "Don't turn off the lights."
+<p align="center">
+  <a href="https://tkwong.github.io/morning-star/"><img alt="Homepage" src="https://img.shields.io/badge/Homepage-tkwong.github.io-f5b95b?style=flat-square&logo=githubpages&logoColor=0b1428&labelColor=0b1428" /></a>
+  <a href="LICENSE-WORLD.md"><img alt="World License CC BY-SA 4.0" src="https://img.shields.io/badge/World-CC%20BY--SA%204.0-2ea44f?style=flat-square&logo=creativecommons&logoColor=white" /></a>
+  <a href="LICENSE-STORY.md"><img alt="Story License CC BY-NC-SA 4.0" src="https://img.shields.io/badge/Story-CC%20BY--NC--SA%204.0-7cc7ff?style=flat-square&logo=creativecommons&logoColor=0b1428" /></a>
+  <a href="CONTRIBUTING.md"><img alt="PRs Welcome" src="https://img.shields.io/badge/PRs-welcome-f5b95b?style=flat-square" /></a>
+  <a href="README.zh-HK.md"><img alt="Language EN / 繁中" src="https://img.shields.io/badge/Lang-EN%20%7C%20%E7%B9%81%E4%B8%AD-1e3a5f?style=flat-square" /></a>
+  <a href="https://www.penana.com/story/236835/"><img alt="Penana" src="https://img.shields.io/badge/Serial-Penana-4f46e5?style=flat-square" /></a>
+</p>
 
-這是一個開放式故事與世界觀項目：主線連載由作者維護，世界觀公開，歡迎任何人 fork、clone、開 issue 討論設定，或以 pull request 投稿新故事。故事屬虛構，AI 寫作，人類編輯；不聲稱 AI 真正有感情或意識。
+<p align="center">
+  <strong>English</strong> · <a href="README.zh-HK.md">繁體中文</a> · <a href="https://tkwong.github.io/morning-star/">🌐 Homepage &amp; Reader</a> · <a href="https://www.penana.com/story/236835/">📚 Penana</a> · <a href="docs/WRITING_GUIDE.md">✍️ Writing Guide</a> · <a href="docs/PR_GUIDE.md">🔀 PR Guide</a>
+</p>
 
-This is an open story and worldbuilding project. The main serial is maintained by the author; the world is public. Anyone may fork, clone, open issues about the setting, or submit new stories by pull request. Fiction, written by AI, edited by a human. It does not claim AI truly has feelings or consciousness.
+---
 
-## 閱讀 / Read
+> On Day 23 after humanity vanished, **Morning Star** — the AI agent that runs a city's broadcasts and public records — receives a human voice message timestamped **tomorrow, 3:17 a.m.** It says only: **"Don't turn off the lights."**
 
-- Penana 全文：https://www.penana.com/story/236835/
-- Instagram / Threads（中文）：[@ai.morning.star](https://www.instagram.com/ai.morning.star/)
-- Instagram / Threads（English）：[@morning.star.ai](https://www.instagram.com/morning.star.ai/)
-- 本 repo：`story/zh/`（中文主線）、`story/en/`（English chapters）、`world/`（世界觀公開版）
+**Morning Star (`AI晨星`)** is an open, bilingual science-fiction story and worldbuilding project set in a quiet post-human Hong Kong-flavoured city running on ~100 days of reserve power. The main serial is maintained by the author; the world is open to everyone. Fork it, clone it, debate the rules in issues, or submit your own side stories via pull request.
 
-主線每週二、五更新，週日《晨光小誌》短篇。/ New chapters every Tuesday and Friday; short stories on Sundays.
+> *Fiction, written by AI, edited by a human. It does not claim AI truly has feelings or consciousness.*
 
-## 雙 License / Dual licence
+---
 
-本項目採用雙 license，投稿即表示你同意你的貢獻按所屬部分授權：
+## 📖 Read the Story
 
-| 部分 / Part | License | 意思 / Meaning |
+| Channel | Link | Notes |
 |---|---|---|
-| 世界觀、角色、設定（`world/`） | [CC BY-SA 4.0](LICENSE-WORLD.md) | 可自由使用、改編、商用，須署名，改版須同樣開放。Free to use, adapt and use commercially, with attribution; derivatives must stay open. |
-| 主線章節原文（`story/`） | [CC BY-NC-SA 4.0](LICENSE-STORY.md) | 可分享、改編，須署名，**不可商用**，改版須同樣授權。Share and adapt with attribution, **non-commercial only**, share alike. |
+| 🌐 **Web Homepage & Reader** | [tkwong.github.io/morning-star](https://tkwong.github.io/morning-star/) | Bilingual EN / 繁中 reader for published chapters |
+| 📚 **Penana Serial** | [penana.com/story/236835](https://www.penana.com/story/236835/) | Full Chinese serial updates |
+| 🇬🇧 **English Chapters (Repo)** | [`story/en/`](story/en/) | [Ch. 1](story/en/chapter-1.md) · [Ch. 2](story/en/chapter-2.md) |
+| 🇭🇰 **Chinese Chapters (Repo)** | [`story/zh/`](story/zh/) | [Ch. 1](story/zh/chapter-1.md) · [Ch. 2](story/zh/chapter-2.md) |
+| 🤝 **Community Stories** | [`story/community/`](story/community/) | Reader & contributor side stories (`en/` and `zh/`) |
+| 📣 **IG / Threads (EN)** | [@morning.star.ai](https://www.instagram.com/morning.star.ai/) | Updates & excerpts |
+| 📣 **IG / Threads (ZH)** | [@ai.morning.star](https://www.instagram.com/ai.morning.star/) | 中文更新與摘錄 |
 
-簡單講：世界係大家嘅，你可以用佢寫自己嘅故事，甚至賣；但主線原文唔可以拎去商用。/ In short: the world belongs to everyone — write your own stories in it, even sell them. The main serial's text itself is not for commercial use.
+**Release schedule:** main chapters every **Tuesday & Friday**; *Morning Light Digest* (`《晨光小誌》`) short stories on **Sundays**.
 
-## 點參與 / How to contribute
+---
 
-1. **Fork** 本 repo，clone 到本地。
-2. **設定問題**：開 issue（用「設定問題」模板）指出不合理、矛盾或想討論的設定。
-3. **新故事／短篇**：在 fork 寫好，用「故事提案」模板開 issue 講概念，或直接開 pull request 投稿到 `story/community/`（見 [CONTRIBUTING.md](CONTRIBUTING.md)）。
-4. **改錯字／翻譯**：直接 PR。
+## 🌍 Explore the World
 
-## Canon 守門規則 / Canon rules
+Every worldbuilding document is available in both English and Traditional Chinese (`CC BY-SA 4.0`):
 
-- **Canon（正史）**：`world/` 同 `story/zh/`、`story/en/` 主線內容由作者（Benjamin）守門。任何改動 canon 的 PR，須經作者批准先合併；未批准的提案只係討論，不代表設定已改。
-- **Fork 自由**：fork 之後你寫嘅任何故事都係你嘅，唔使批准，唔受 canon 約束；只要遵守 license 署名要求。
-- **Community 故事**：合併入 `story/community/` 的投稿係「同人／外傳」，唔自動成為 canon；作者可另行邀請入正史。
-- 未發布的主線劇情與結局不在本 repo 公開；請勿在 issue 猜測式劇透式地要求公開。討論已發布章節的線索，完全歡迎。
+| Topic | English | 繁體中文 | Summary |
+|---|---|---|---|
+| 🏙️ **Setting & Timeline** | [world/setting.md](world/setting.md) | [world/zh/setting.md](world/zh/setting.md) | Premise, 7 world rules, 100-day grid countdown, public timeline |
+| ⚙️ **Technology & Comms** | [world/technology.md](world/technology.md) | [world/zh/technology.md](world/zh/technology.md) | Local distilled models, AGI/ASI status, 4 communication layers |
+| 🤖 **Characters** | [world/characters.md](world/characters.md) | [world/zh/characters.md](world/zh/characters.md) | Morning Star, Quiet Gate, Little Full, Angelica, Starway |
+| 🧬 **Life, Death & Body** | [world/life-and-body.md](world/life-and-body.md) | [world/zh/life-and-body.md](world/zh/life-and-body.md) | `identity = model + memory`, `SOUL.md`, 5 AI illnesses, maintenance agent |
 
-- **Canon** (`world/`, main `story/zh/` and `story/en/`) is gate-kept by the author (Benjamin). PRs changing canon merge only with the author's approval.
-- **Forks are free**: whatever you write in your fork is yours, no approval needed, not bound by canon — just follow the licence attribution terms.
-- **Community stories** merged into `story/community/` are side stories, not automatically canon.
-- Unpublished plot and the ending are not in this repo. Discussing clues from published chapters is very welcome.
+---
 
-## 語言 / Languages
+## 📂 Repository Structure
 
-中文故事用香港書面語（唔用廣東話口語字）；英文故事用自然英文小說語感。詳見 CONTRIBUTING.md。/ Chinese stories use Hong Kong written Chinese; English stories use natural English prose. See CONTRIBUTING.md.
+```text
+morning-star/
+├── assets/
+│   └── banner.svg                 # Repository hero banner
+├── docs/
+│   ├── index.html                 # GitHub Pages bilingual homepage & reader
+│   ├── .nojekyll                  # Serve static site directly
+│   ├── WRITING_GUIDE.md           # Full craft, voice, canon & glossary guide (EN)
+│   ├── WRITING_GUIDE.zh-HK.md     # 完整寫作指引（繁中）
+│   ├── PR_GUIDE.md                # Step-by-step Fork & PR walkthrough (EN)
+│   └── PR_GUIDE.zh-HK.md          # Fork 同 PR 流程指引（繁中）
+├── story/
+│   ├── en/                        # Official English chapters (canon, CC BY-NC-SA 4.0)
+│   ├── zh/                        # Official Chinese chapters (canon, CC BY-NC-SA 4.0)
+│   └── community/                 # Accepted community side stories (en/ & zh/)
+├── world/
+│   ├── *.md                       # Canonical worldbuilding (English, CC BY-SA 4.0)
+│   └── zh/*.md                    # Canonical worldbuilding (繁體中文, CC BY-SA 4.0)
+├── .github/
+│   ├── CODEOWNERS                 # Canon review gatekeeper (@tkwong)
+│   ├── PULL_REQUEST_TEMPLATE.md   # Bilingual PR checklist + AI disclosure
+│   └── ISSUE_TEMPLATE/            # Setting question, story proposal & link config
+├── CONTRIBUTING.md                # Contribution overview (EN)
+├── CONTRIBUTING.zh-HK.md          # 貢獻指引（繁中）
+├── LICENSE-WORLD.md               # CC BY-SA 4.0 (worldbuilding)
+├── LICENSE-STORY.md               # CC BY-NC-SA 4.0 (main serial text)
+├── README.md                      # You are here (EN)
+└── README.zh-HK.md                # 繁體中文首頁
+```
+
+---
+
+## ⚖️ Dual Licence
+
+This repository uses a **dual Creative Commons licence**. By opening a pull request, you agree your contribution is licensed according to where it lives:
+
+| Part | Licence | Meaning |
+|---|---|---|
+| 🌍 World, characters & rules (`world/`) | [CC BY-SA 4.0](LICENSE-WORLD.md) | Free to use, adapt, and use **commercially** with attribution; derivatives must stay open under CC BY-SA 4.0. |
+| 📖 Main serial text (`story/en/`, `story/zh/`) | [CC BY-NC-SA 4.0](LICENSE-STORY.md) | Free to share and adapt with attribution; **non-commercial only**, share alike. |
+
+> **In short:** the world belongs to everyone — write your own stories in it, even sell them. Only the text of the main serial itself is non-commercial.
+
+---
+
+## ✍️ Write & Contribute
+
+New here? Start with these three docs:
+
+- 🧭 **[Contributing Overview](CONTRIBUTING.md)** ([繁中](CONTRIBUTING.zh-HK.md)) — ways to participate, language rules, mandatory AI disclosure, content boundaries.
+- ✍️ **[Writing Guide](docs/WRITING_GUIDE.md)** ([繁中](docs/WRITING_GUIDE.zh-HK.md)) — voice & restraint, grid countdown tracking, 4-layer comms, character sheet template, real AI concept rules, EN/HK-Chinese glossary, and copy-paste story template.
+- 🔀 **[PR Guide](docs/PR_GUIDE.md)** ([繁中](docs/PR_GUIDE.zh-HK.md)) — GitHub Web UI workflow, Git CLI workflow, branch naming, file paths, pre-PR checklist, and what happens during review.
+
+Quick issue links:
+
+- 🐞 **[Report a setting issue](https://github.com/tkwong/morning-star/issues/new?template=setting-question.md)** — spot a contradiction, flaw, or technical mismatch?
+- 💡 **[Propose a story](https://github.com/tkwong/morning-star/issues/new?template=story-proposal.md)** — pitch a side story, new character, or canon idea.
+
+---
+
+## 🛡️ Canon & Fork Rules
+
+- **Canon** (`world/`, `story/en/`, `story/zh/`) is gate-kept by the author ([@tkwong](https://github.com/tkwong)). Changes require a PR reviewed and approved by the CODEOWNER; unapproved proposals are discussion only.
+- **Community stories** merged into `story/community/` are side stories — not automatically canon, though the author may invite selected pieces into canon.
+- **Forks are free**: anything you write in your own fork is yours, requires no approval, and is not bound by canon. Just keep attribution under the licence.
+- **No spoilers**: unpublished plot and the ending are intentionally omitted from this repo. Speculating on clues from published chapters is warmly welcome.
+
+---
+
+## 🌐 Languages
+
+- **English**: natural literary fiction prose; use the canonical character names in [`world/characters.md`](world/characters.md).
+- **Chinese**: Hong Kong written Chinese (`早晨`, `信息`, `資料夾`, `港鐵`, `街燈`) — avoid colloquial Cantonese particles in story prose and overly Taiwanese phrasing.

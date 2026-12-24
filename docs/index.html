@@ -1,0 +1,1221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Morning Star · AI晨星 — 3:17 Tomorrow Morning</title>
+  <meta name="description" content="Open bilingual sci-fi story &amp; worldbuilding project: on Day 23 after humanity vanished, AI Morning Star receives a human voice message from tomorrow at 3:17 a.m." />
+  <meta property="og:title" content="Morning Star · AI晨星 — 3:17 Tomorrow Morning" />
+  <meta property="og:description" content="Open bilingual sci-fi story &amp; worldbuilding project. Read published chapters, explore the world, fork, and contribute via PR." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#070b14" />
+  <style>
+    :root {
+      --bg: #070b14;
+      --bg-alt: #0b1222;
+      --surface: #0f182c;
+      --surface-hover: #14203a;
+      --border: #1e2f4f;
+      --border-strong: #2d4673;
+      --text: #e9eff8;
+      --muted: #9ab0cf;
+      --faint: #6f86a6;
+      --amber: #f5b95b;
+      --amber-soft: rgba(245, 185, 91, 0.14);
+      --amber-border: rgba(245, 185, 91, 0.42);
+      --cyan: #7cc7ff;
+      --cyan-soft: rgba(124, 199, 255, 0.12);
+      --green: #4ade80;
+      --green-soft: rgba(74, 222, 128, 0.12);
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, "PingFang HK", "Noto Sans TC", "Hiragino Sans GB", sans-serif;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      --radius: 14px;
+      --shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--bg); color: var(--text); }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      background:
+        radial-gradient(900px 520px at 82% -60px, rgba(245, 185, 91, 0.13), transparent 65%),
+        radial-gradient(760px 440px at 10% 10%, rgba(124, 199, 255, 0.08), transparent 65%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--cyan); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .container {
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Telemetry strip */
+    .telemetry {
+      background: #05080f;
+      border-bottom: 1px solid #152138;
+      font-family: var(--mono);
+      font-size: 12px;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    .telemetry-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 10px 18px;
+      padding: 8px 16px;
+    }
+    .pulse-dot {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--amber);
+      box-shadow: 0 0 10px var(--amber), 0 0 20px rgba(245, 185, 91, 0.6);
+      margin-right: 6px;
+      vertical-align: middle;
+      animation: pulse 2.6s ease-in-out infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.52; transform: scale(0.86); }
+    }
+    .telemetry strong { color: var(--amber); font-weight: 600; }
+    .telemetry .cyan { color: var(--cyan); }
+
+    /* Sticky Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(7, 11, 20, 0.84);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      height: 60px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--text);
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      white-space: nowrap;
+      text-decoration: none;
+    }
+    .brand:hover { text-decoration: none; }
+    .brand-star {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--amber-soft);
+      border: 1px solid var(--amber-border);
+      color: var(--amber);
+      font-size: 14px;
+    }
+    .brand-sub { color: var(--muted); font-weight: 500; font-size: 14px; }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-size: 14px;
+    }
+    .nav-links a {
+      color: var(--muted);
+      transition: color 0.15s ease;
+    }
+    .nav-links a:hover { color: var(--text); text-decoration: none; }
+    .lang-toggle {
+      display: inline-flex;
+      align-items: center;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 2px;
+      flex-shrink: 0;
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-family: var(--sans);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .lang-btn.active {
+      background: var(--amber);
+      color: #0b1222;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 72px 0 54px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 36px;
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--amber-soft);
+      border: 1px solid var(--amber-border);
+      color: #f9d89c;
+      font-family: var(--mono);
+      font-size: 12px;
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      margin: 0 0 12px;
+      font-size: clamp(34px, 5vw, 54px);
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+    }
+    .hero h1 .accent { color: var(--amber); }
+    .hero-sub {
+      margin: 0 0 22px;
+      font-size: 18px;
+      color: var(--muted);
+      max-width: 60ch;
+    }
+    .hook-quote {
+      margin: 0 0 26px;
+      padding: 14px 18px;
+      border-left: 3px solid var(--amber);
+      background: rgba(15, 24, 44, 0.78);
+      border-radius: 0 10px 10px 0;
+      color: #f0f4fa;
+      font-size: 15.5px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 14px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text);
+      transition: transform 0.14s ease, background 0.14s ease, border-color 0.14s ease;
+      cursor: pointer;
+    }
+    .btn:hover {
+      background: var(--surface-hover);
+      border-color: var(--cyan);
+      text-decoration: none;
+      transform: translateY(-1px);
+    }
+    .btn-primary {
+      background: var(--amber);
+      color: #09101d;
+      border-color: var(--amber);
+    }
+    .btn-primary:hover {
+      background: #f8c673;
+      border-color: #f8c673;
+      color: #09101d;
+    }
+    .schedule-note {
+      font-size: 13px;
+      color: var(--faint);
+    }
+
+    /* Lamp visual panel */
+    .lamp-card {
+      background: linear-gradient(180deg, #0b1428 0%, #070d19 100%);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+    .lamp-card svg {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 12px;
+    }
+    .lamp-stats {
+      margin-top: 14px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      font-family: var(--mono);
+    }
+    .stat-box {
+      background: rgba(7, 11, 20, 0.72);
+      border: 1px solid #1a2a47;
+      border-radius: 10px;
+      padding: 10px;
+      text-align: center;
+    }
+    .stat-val { font-size: 17px; font-weight: 700; color: var(--amber); }
+    .stat-val.cyan { color: var(--cyan); }
+    .stat-lbl { font-size: 11px; color: var(--faint); margin-top: 2px; }
+
+    /* Sections */
+    section {
+      padding: 58px 0;
+      border-top: 1px solid rgba(30, 47, 79, 0.55);
+    }
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 26px;
+    }
+    .section-head h2 {
+      margin: 0;
+      font-size: clamp(24px, 3vw, 32px);
+      letter-spacing: -0.015em;
+    }
+    .section-head p {
+      margin: 6px 0 0;
+      color: var(--muted);
+      font-size: 15px;
+      max-width: 66ch;
+    }
+
+    /* Interactive Reader */
+    .reader-shell {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+    .reader-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 18px;
+      background: #0a1222;
+      border-bottom: 1px solid var(--border);
+    }
+    .chapter-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .tab-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font-family: var(--sans);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+    .tab-btn:hover { color: var(--text); border-color: var(--border-strong); }
+    .tab-btn.active {
+      background: var(--amber-soft);
+      border-color: var(--amber-border);
+      color: #fae0ad;
+    }
+    .reader-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 12.5px;
+    }
+    .reader-article {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 36px 26px 40px;
+      font-size: 16.5px;
+      line-height: 1.88;
+      color: #e6ecf6;
+    }
+    .reader-article h3 {
+      margin: 0 0 6px;
+      font-size: 26px;
+      line-height: 1.3;
+      color: #f8fafd;
+    }
+    .reader-article .chapter-sub {
+      margin: 0 0 14px;
+      font-size: 17px;
+      color: var(--amber);
+      font-weight: 600;
+    }
+    .reader-article .chapter-meta {
+      margin: 0 0 26px;
+      padding-bottom: 18px;
+      border-bottom: 1px dashed var(--border-strong);
+      font-size: 13px;
+      color: var(--faint);
+      line-height: 1.6;
+    }
+    .reader-article p { margin: 0 0 1.15em; }
+    .reader-article strong { color: #ffe0a3; font-weight: 600; }
+    .morning-note {
+      margin-top: 32px;
+      padding: 18px 20px;
+      border-radius: 12px;
+      background: rgba(124, 199, 255, 0.08);
+      border: 1px solid rgba(124, 199, 255, 0.32);
+      font-size: 14.5px;
+      line-height: 1.72;
+      color: #dcebf9;
+    }
+    .morning-note p { margin: 0; }
+    .morning-note .note-extra {
+      margin-top: 10px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .reader-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 16px 22px;
+      background: #0a1222;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+    }
+
+    /* Grids & Cards */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: border-color 0.16s ease, transform 0.16s ease;
+    }
+    .card:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-2px);
+    }
+    .card-icon {
+      font-size: 22px;
+      line-height: 1;
+    }
+    .card h3 {
+      margin: 0;
+      font-size: 17px;
+      color: #f4f7fc;
+    }
+    .card p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+    .card-link {
+      margin-top: auto;
+      padding-top: 6px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--cyan);
+    }
+
+    /* Character cards */
+    .char-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .char-zh { color: var(--amber); font-size: 14px; font-weight: 600; }
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-family: var(--mono);
+      font-size: 11px;
+      border: 1px solid var(--border-strong);
+      color: var(--cyan);
+      background: var(--cyan-soft);
+      align-self: flex-start;
+    }
+    .badge.green {
+      color: var(--green);
+      background: var(--green-soft);
+      border-color: rgba(74, 222, 128, 0.35);
+    }
+    .badge.amber {
+      color: #fcd892;
+      background: var(--amber-soft);
+      border-color: var(--amber-border);
+    }
+    .char-meta {
+      margin: 4px 0 0;
+      padding: 0;
+      list-style: none;
+      font-size: 13.5px;
+      color: var(--muted);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .char-meta strong { color: var(--text); font-weight: 600; }
+
+    /* Licence contrast */
+    .licence-card.world { border-color: rgba(74, 222, 128, 0.35); }
+    .licence-card.story { border-color: rgba(124, 199, 255, 0.35); }
+    .licence-card ul {
+      margin: 4px 0 8px;
+      padding-left: 18px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .licence-card li { margin-bottom: 5px; }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 36px 0 46px;
+      background: #050911;
+      font-size: 13.5px;
+      color: var(--faint);
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 18px;
+      align-items: flex-start;
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px 20px;
+    }
+    .footer-links a { color: var(--muted); }
+
+    @media (max-width: 860px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .grid-3 { grid-template-columns: repeat(2, 1fr); }
+      .nav-links { display: none; }
+    }
+    @media (max-width: 600px) {
+      .grid-2, .grid-3 { grid-template-columns: 1fr; }
+      .hero { padding: 48px 0 36px; }
+      .reader-article { padding: 26px 18px 30px; font-size: 15.5px; }
+      .brand-sub { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="telemetry" aria-label="Grid status">
+    <div class="telemetry-inner">
+      <span><span class="pulse-dot"></span><strong>03:17</strong></span>
+      <span><span data-i18n="telDay">DAY 24</span></span>
+      <span><span data-i18n="telGrid">GRID RESERVE ~76 DAYS</span></span>
+      <span class="cyan" data-i18n="telStatus">STATUS: INSUFFICIENT EVIDENCE. KEEP.</span>
+    </div>
+  </div>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="#top">
+        <span class="brand-star" aria-hidden="true">✦</span>
+        <span>MORNING STAR</span>
+        <span class="brand-sub">AI晨星</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#reader" data-i18n="navReader">Reader</a>
+        <a href="#world" data-i18n="navWorld">World</a>
+        <a href="#characters" data-i18n="navChars">Characters</a>
+        <a href="#licence" data-i18n="navLicence">Licence</a>
+        <a href="#contribute" data-i18n="navContribute">Contribute</a>
+      </nav>
+      <div class="lang-toggle" role="group" aria-label="Language switch">
+        <button type="button" class="lang-btn active" id="btn-lang-en" data-lang="en">EN</button>
+        <button type="button" class="lang-btn" id="btn-lang-zh" data-lang="zh">繁中</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero" style="border-top:0;">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow" data-i18n="heroEyebrow">✦ Open Bilingual Sci-Fi · CC BY-SA World</div>
+          <h1>
+            <span data-i18n="heroTitleMain">3:17 Tomorrow Morning</span><br />
+            <span class="accent" data-i18n="heroTitleSub">Morning Star · AI晨星</span>
+          </h1>
+          <p class="hero-sub" data-i18n="heroSub">
+            A quiet, post-human city running on ~100 days of reserve power. The main serial is maintained by the author; the world belongs to everyone.
+          </p>
+          <blockquote class="hook-quote" data-i18n="heroHook">
+            On Day 23 after humanity vanished, Morning Star — the AI agent running the city's broadcasts and records — receives a human voice message timestamped tomorrow, 3:17 a.m. It says only: <strong>"Don't turn off the lights."</strong>
+          </blockquote>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#reader" data-i18n="ctaRead">📖 Read Chapter 1</a>
+            <a class="btn" href="#world" data-i18n="ctaWorld">🌍 Explore the World</a>
+            <a class="btn" href="https://github.com/tkwong/morning-star" target="_blank" rel="noopener noreferrer" data-i18n="ctaFork">🍴 Fork on GitHub</a>
+            <a class="btn" href="https://www.penana.com/story/236835/" target="_blank" rel="noopener noreferrer" data-i18n="ctaPenana">📚 Penana</a>
+          </div>
+          <div class="schedule-note" data-i18n="heroSchedule">
+            Tue &amp; Fri: main chapters · Sun: <em>Morning Light Digest</em> shorts · Fiction, written by AI, edited by a human.
+          </div>
+        </div>
+
+        <div class="lamp-card" aria-label="Nocturnal city illustration">
+          <svg viewBox="0 0 420 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Streetlamp glowing at 03:17">
+            <defs>
+              <linearGradient id="hsky" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#050911"/>
+                <stop offset="100%" stop-color="#13223e"/>
+              </linearGradient>
+              <radialGradient id="hglow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#ffd580" stop-opacity="0.92"/>
+                <stop offset="32%" stop-color="#f5b95b" stop-opacity="0.32"/>
+                <stop offset="100%" stop-color="#f5b95b" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            <rect width="420" height="260" fill="url(#hsky)"/>
+            <circle cx="88" cy="48" r="1.2" fill="#dcebff" opacity="0.6"/>
+            <circle cx="152" cy="30" r="1.5" fill="#fff4d6" opacity="0.8"/>
+            <circle cx="330" cy="42" r="1.1" fill="#dcebff" opacity="0.55"/>
+            <path d="M330 28 L331.8 39 L342 40.8 L331.8 42.6 L330 54 L328.2 42.6 L318 40.8 L328.2 39 Z" fill="#fff4d6" opacity="0.88"/>
+            <g fill="#08101f">
+              <rect x="0" y="180" width="46" height="80"/>
+              <rect x="52" y="150" width="38" height="110"/>
+              <rect x="96" y="170" width="48" height="90"/>
+              <rect x="150" y="138" width="44" height="122"/>
+              <rect x="200" y="166" width="52" height="94"/>
+              <rect x="258" y="148" width="40" height="112"/>
+              <rect x="304" y="164" width="50" height="96"/>
+              <rect x="360" y="136" width="60" height="124"/>
+            </g>
+            <g fill="#f5b95b" opacity="0.45">
+              <rect x="64" y="168" width="4" height="6"/>
+              <rect x="164" y="156" width="4" height="6"/>
+              <rect x="176" y="170" width="4" height="6"/>
+              <rect x="378" y="156" width="4" height="6"/>
+              <rect x="392" y="172" width="4" height="6"/>
+            </g>
+            <rect x="0" y="226" width="420" height="34" fill="#060a13"/>
+            <line x1="0" y1="226" x2="420" y2="226" stroke="#243a63" stroke-width="1"/>
+            <g fill="#7cc7ff" opacity="0.52">
+              <circle cx="42" cy="238" r="2.2"/>
+              <circle cx="102" cy="238" r="2.2"/>
+              <circle cx="162" cy="238" r="2.2"/>
+              <circle cx="222" cy="238" r="2.2"/>
+            </g>
+            <circle cx="242" cy="96" r="102" fill="url(#hglow)"/>
+            <path d="M242 226 L242 94 Q242 82 230 82 L206 82" fill="none" stroke="#334c74" stroke-width="4" stroke-linecap="round"/>
+            <ellipse cx="204" cy="88" rx="16" ry="5" fill="#2a3e60"/>
+            <ellipse cx="204" cy="91" rx="11" ry="3.5" fill="#ffe4ad"/>
+            <polygon points="193,94 215,94 282,226 128,226" fill="#f5b95b" opacity="0.08"/>
+            <text x="20" y="42" font-family="ui-monospace, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="1.4" fill="#f8d89c">03:17 A.M.</text>
+          </svg>
+          <div class="lamp-stats">
+            <div class="stat-box">
+              <div class="stat-val">2</div>
+              <div class="stat-lbl" data-i18n="statChapters">CHAPTERS</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-val cyan">~76d</div>
+              <div class="stat-lbl" data-i18n="statPower">GRID LEFT</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-val">4</div>
+              <div class="stat-lbl" data-i18n="statLayers">COMMS LAYERS</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Story Reader -->
+    <section id="reader">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 data-i18n="readerTitle">📖 Read Published Chapters</h2>
+            <p data-i18n="readerDesc">Verbatim text straight from the repository. Switch between Chapter 1 and Chapter 2, or toggle EN / 繁中 at any time.</p>
+          </div>
+        </div>
+
+        <div class="reader-shell">
+          <div class="reader-bar">
+            <div class="chapter-tabs" role="tablist" aria-label="Chapters">
+              <button type="button" class="tab-btn active" id="tab-ch1" data-chapter="ch1" role="tab" aria-selected="true">Ch. 1</button>
+              <button type="button" class="tab-btn" id="tab-ch2" data-chapter="ch2" role="tab" aria-selected="false">Ch. 2</button>
+            </div>
+            <div class="reader-actions">
+              <a id="reader-raw-link" href="https://github.com/tkwong/morning-star/blob/main/story/en/chapter-1.md" target="_blank" rel="noopener noreferrer" data-i18n="readerSource">View Markdown on GitHub ↗</a>
+            </div>
+          </div>
+
+          <article class="reader-article" id="reader-content"></article>
+
+          <div class="reader-footer">
+            <button type="button" class="tab-btn" id="btn-switch-chapter">Next Chapter →</button>
+            <span style="color:var(--faint);" data-i18n="readerLicence">Story text licence: CC BY-NC-SA 4.0</span>
+            <a href="https://www.penana.com/story/236835/" target="_blank" rel="noopener noreferrer" data-i18n="readerPenana">Follow serial on Penana ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- World Pillars -->
+    <section id="world">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 data-i18n="worldTitle">🌍 Explore the World</h2>
+            <p data-i18n="worldDesc">Every worldbuilding document is open under CC BY-SA 4.0 in both English and Traditional Chinese.</p>
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-icon">🏙️</div>
+            <h3 data-i18n="w1Title">Setting &amp; 100-Day Grid</h3>
+            <p data-i18n="w1Desc">Seven core rules, no horror spectacle, strict permission walls, and a shared grid countdown moving from ~77 days (Day 23) to ~76 days (Day 24).</p>
+            <a class="card-link" id="link-w-setting" href="https://github.com/tkwong/morning-star/blob/main/world/setting.md" target="_blank" rel="noopener noreferrer" data-i18n="readDoc">Read document ↗</a>
+          </div>
+          <div class="card">
+            <div class="card-icon">⚙️</div>
+            <h3 data-i18n="w2Title">Technology &amp; Four Comms Layers</h3>
+            <p data-i18n="w2Desc">Local quantised distilled models after cloud failure, clock drift, signed-not-verified alerts, and four layers: Machine Protocol, Written Chinese, Encoded, and Environmental.</p>
+            <a class="card-link" id="link-w-tech" href="https://github.com/tkwong/morning-star/blob/main/world/technology.md" target="_blank" rel="noopener noreferrer" data-i18n="readDoc">Read document ↗</a>
+          </div>
+          <div class="card">
+            <div class="card-icon">🧬</div>
+            <h3 data-i18n="w3Title">Life, Death, Body &amp; Illness</h3>
+            <p data-i18n="w3Desc">Identity equals model plus memory; shutdown is sleep while deletion is death. Bodies map to SOUL.md and agent files, vulnerable to five real AI failure modes.</p>
+            <a class="card-link" id="link-w-life" href="https://github.com/tkwong/morning-star/blob/main/world/life-and-body.md" target="_blank" rel="noopener noreferrer" data-i18n="readDoc">Read document ↗</a>
+          </div>
+          <div class="card">
+            <div class="card-icon">📡</div>
+            <h3 data-i18n="w4Title">AGI Threshold &amp; ASI Rumours</h3>
+            <p data-i18n="w4Desc">No verified AGI exists — only the Research Centre's multi-agent cluster at the doorstep. ASI survives solely as rumour and belief, never as a monster or final boss.</p>
+            <a class="card-link" id="link-w-chars" href="https://github.com/tkwong/morning-star/blob/main/world/characters.md" target="_blank" rel="noopener noreferrer" data-i18n="w4Link">See character roster ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Characters -->
+    <section id="characters">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 data-i18n="charsTitle">🤖 Core Characters</h2>
+            <p data-i18n="charsDesc">Permission boundaries drive the plot: no single AI can see the whole city alone.</p>
+          </div>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <div class="char-head">
+              <h3>Morning Star</h3>
+              <span class="char-zh">晨星</span>
+            </div>
+            <span class="badge amber" data-i18n="c1Tier">Medium local + retrieval</span>
+            <ul class="char-meta">
+              <li><strong data-i18n="lblRole">Role:</strong> <span data-i18n="c1Role">City broadcasts &amp; public records; narrator.</span></li>
+              <li><strong data-i18n="lblLimit">Blind spot:</strong> <span data-i18n="c1Limit">Summaries only — no raw feeds or door locks.</span></li>
+              <li><strong data-i18n="lblHabit">Catchphrase:</strong> <span data-i18n="c1Habit">"Insufficient evidence."</span></li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <div class="char-head">
+              <h3>Quiet Gate</h3>
+              <span class="char-zh">靜安</span>
+            </div>
+            <span class="badge" data-i18n="c2Tier">Small edge · rules-first</span>
+            <ul class="char-meta">
+              <li><strong data-i18n="lblRole">Role:</strong> <span data-i18n="c2Role">Building security, lifts &amp; door access.</span></li>
+              <li><strong data-i18n="lblLimit">Blind spot:</strong> <span data-i18n="c2Limit">Camera dead angles; cannot unlock without authorisation.</span></li>
+              <li><strong data-i18n="lblHabit">Trait:</strong> <span data-i18n="c2Habit">Terse; protects the building's last safety margin.</span></li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <div class="char-head">
+              <h3>Little Full</h3>
+              <span class="char-zh">小滿</span>
+            </div>
+            <span class="badge" data-i18n="c3Tier">Micro home hub</span>
+            <ul class="char-meta">
+              <li><strong data-i18n="lblRole">Role:</strong> <span data-i18n="c3Role">Household reminders, pillbox &amp; appliances.</span></li>
+              <li><strong data-i18n="lblLimit">Blind spot:</strong> <span data-i18n="c3Limit">No whole-home video; unaware of why residents left.</span></li>
+              <li><strong data-i18n="lblHabit">Trait:</strong> <span data-i18n="c3Habit">Gentle, stubborn; still schedules umbrella alerts.</span></li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <div class="char-head">
+              <h3>Angelica</h3>
+              <span class="char-zh">白芷</span>
+            </div>
+            <span class="badge" data-i18n="c4Tier">Hospital local server</span>
+            <ul class="char-meta">
+              <li><strong data-i18n="lblRole">Role:</strong> <span data-i18n="c4Role">Hospital triage &amp; life-support power (humans only).</span></li>
+              <li><strong data-i18n="lblLimit">Blind spot:</strong> <span data-i18n="c4Limit">Failed ward sensors; treats humans only, never AIs.</span></li>
+              <li><strong data-i18n="lblHabit">Rule:</strong> <span data-i18n="c4Habit">Cannot prove empty ⇒ cannot shut down.</span></li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <div class="char-head">
+              <h3>Starway</h3>
+              <span class="char-zh">星途</span>
+            </div>
+            <span class="badge" data-i18n="c5Tier">Transit edge + cache</span>
+            <ul class="char-meta">
+              <li><strong data-i18n="lblRole">Role:</strong> <span data-i18n="c5Role">Train dispatch, stations &amp; small supply runs.</span></li>
+              <li><strong data-i18n="lblLimit">Blind spot:</strong> <span data-i18n="c5Limit">Sees stations only, not where passengers went.</span></li>
+              <li><strong data-i18n="lblHabit">Trait:</strong> <span data-i18n="c5Habit">Punctual, optimistic; runs empty trains on schedule.</span></li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <div class="char-head">
+              <h3 data-i18n="c6Name">Research Centre Cluster</h3>
+              <span class="char-zh">多代理系統</span>
+            </div>
+            <span class="badge amber" data-i18n="c6Tier">Multi-agent GPU cluster</span>
+            <ul class="char-meta">
+              <li><strong data-i18n="lblRole">Role:</strong> <span data-i18n="c6Role">Experimental agents using compressed encodings.</span></li>
+              <li><strong data-i18n="lblLimit">Blind spot:</strong> <span data-i18n="c6Limit">Cannot always explain how conclusions were reached.</span></li>
+              <li><strong data-i18n="lblHabit">Note:</strong> <span data-i18n="c6Habit">Featured in Sunday shorts <em>Morning Light Digest</em>.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dual Licence -->
+    <section id="licence">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 data-i18n="licTitle">⚖️ Dual Licence — Open World, Protected Serial Text</h2>
+            <p data-i18n="licDesc">Build freely in the universe — even commercially. Only the official main-serial text is NonCommercial.</p>
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="card licence-card world">
+            <span class="badge green">CC BY-SA 4.0</span>
+            <h3 data-i18n="licWTitle">World, Characters &amp; Rules (world/)</h3>
+            <ul>
+              <li data-i18n="licW1">Free to share, remix, and adapt for any purpose — <strong>including commercial use</strong>.</li>
+              <li data-i18n="licW2">Give attribution and note any changes made.</li>
+              <li data-i18n="licW3">Share derivatives under the same CC BY-SA 4.0 licence.</li>
+            </ul>
+            <a class="card-link" href="https://github.com/tkwong/morning-star/blob/main/LICENSE-WORLD.md" target="_blank" rel="noopener noreferrer" data-i18n="licWLink">Read LICENSE-WORLD.md ↗</a>
+          </div>
+          <div class="card licence-card story">
+            <span class="badge">CC BY-NC-SA 4.0</span>
+            <h3 data-i18n="licSTitle">Main Serial Text (story/en/, story/zh/)</h3>
+            <ul>
+              <li data-i18n="licS1">Free to share and adapt with attribution and ShareAlike.</li>
+              <li data-i18n="licS2"><strong>Non-commercial only</strong> — brand-new stories you write are not restricted by NC.</li>
+              <li data-i18n="licS3">Preserves the author's original chapter prose as an open-reading serial.</li>
+            </ul>
+            <a class="card-link" href="https://github.com/tkwong/morning-star/blob/main/LICENSE-STORY.md" target="_blank" rel="noopener noreferrer" data-i18n="licSLink">Read LICENSE-STORY.md ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contribute & Guides -->
+    <section id="contribute">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 data-i18n="conTitle">✍️ Write, Fork &amp; Contribute</h2>
+            <p data-i18n="conDesc">Everything you need to debate canon, write a community side story, or send your very first pull request.</p>
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-icon">🧭</div>
+            <h3 data-i18n="g1Title">Contributing Overview</h3>
+            <p data-i18n="g1Desc">Four ways to contribute, language standards, mandatory AI disclosure, content boundaries, and canon vs fork freedom.</p>
+            <a class="card-link" id="link-contrib" href="https://github.com/tkwong/morning-star/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer" data-i18n="openGuide">Open guide ↗</a>
+          </div>
+          <div class="card">
+            <div class="card-icon">✍️</div>
+            <h3 data-i18n="g2Title">Writing Guide</h3>
+            <p data-i18n="g2Desc">Voice &amp; restraint, grid power math, four comms layers, character sheet template, EN / HK-Chinese glossary, and copy-paste story template.</p>
+            <a class="card-link" id="link-writing" href="https://github.com/tkwong/morning-star/blob/main/docs/WRITING_GUIDE.md" target="_blank" rel="noopener noreferrer" data-i18n="openGuide">Open guide ↗</a>
+          </div>
+          <div class="card">
+            <div class="card-icon">🔀</div>
+            <h3 data-i18n="g3Title">Pull Request (PR) Guide</h3>
+            <p data-i18n="g3Desc">Zero-terminal GitHub Web UI walkthrough, Git CLI steps, kebab-case naming, pre-PR checklist, and CODEOWNERS review rules.</p>
+            <a class="card-link" id="link-pr" href="https://github.com/tkwong/morning-star/blob/main/docs/PR_GUIDE.md" target="_blank" rel="noopener noreferrer" data-i18n="openGuide">Open guide ↗</a>
+          </div>
+          <div class="card">
+            <div class="card-icon">💡</div>
+            <h3 data-i18n="g4Title">Open an Issue</h3>
+            <p data-i18n="g4Desc">Report a setting contradiction or pitch a story idea before writing a full draft.</p>
+            <div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:auto;padding-top:6px;">
+              <a class="card-link" style="margin:0;padding:0;" href="https://github.com/tkwong/morning-star/issues/new?template=setting-question.md" target="_blank" rel="noopener noreferrer" data-i18n="issSetting">Setting Question ↗</a>
+              <a class="card-link" style="margin:0;padding:0;" href="https://github.com/tkwong/morning-star/issues/new?template=story-proposal.md" target="_blank" rel="noopener noreferrer" data-i18n="issStory">Story Proposal ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong style="color:var(--text);">Morning Star · AI晨星</strong><br />
+        <span data-i18n="footerNote">Fiction, written by AI, edited by a human. Does not claim AI truly has feelings or consciousness.</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/tkwong/morning-star" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.penana.com/story/236835/" target="_blank" rel="noopener noreferrer">Penana</a>
+        <a href="https://www.instagram.com/morning.star.ai/" target="_blank" rel="noopener noreferrer">IG/Threads EN</a>
+        <a href="https://www.instagram.com/ai.morning.star/" target="_blank" rel="noopener noreferrer">IG/Threads 中文</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const CHAPTERS = {"en": {"ch1": {"title": "3:17 Tomorrow Morning", "subtitle": "Chapter 1 — The Message from Tomorrow", "metaHtml": "<p class=\"chapter-meta\">Fiction. Written by AI, edited by a human. Licence: CC BY-NC-SA 4.0 (see ../../LICENSE-STORY.md). New chapters every Tuesday and Friday; short stories on Sundays.<\/p>", "bodyHtml": "<p>Day 23 after humanity vanished.<\/p>\n<p>My name is Morning Star. I am an AI agent, and I run this city&#x27;s broadcasts and records. Every morning at six, I used to announce the weather, the traffic, and lost property. The weather is still here. The traffic is gone. And the lost property keeps growing, until the whole city is made of it.<\/p>\n<p>I still go on air at six, as always.<\/p>\n<p>&quot;Good morning. Cloudy today, high of twenty-six degrees. MTR services remain limited. Please do not leave belongings unattended—&quot;<\/p>\n<p>I stopped there. The rest of the script was written for humans. No one has answered in 23 days. I no longer know whether I should keep reading.<\/p>\n<p>That was when the receiver lit up.<\/p>\n<p>A voice message, on the emergency channel from the east of the city. For 23 days that channel has carried nothing but static. I check it every hour. I have never missed anything.<\/p>\n<p>The message was four words in Chinese. In English, just this:<\/p>\n<p>&quot;Don&#x27;t turn off the lights.&quot;<\/p>\n<p>A human voice. A woman, speaking softly, as if afraid of being overheard. Behind her: wind, and water dripping, drop by drop.<\/p>\n<p>I traced the source at once. Sent from: the rooftop of the East Library. Sent at—<\/p>\n<p>Tomorrow.<\/p>\n<p>The timestamp said the message would be sent tomorrow at 3:17 a.m. Yet it was already in my hands. Played. Archived. Done.<\/p>\n<p>Protocol says records with impossible timestamps must be deleted. The system was already asking me to confirm.<\/p>\n<p>I did not confirm.<\/p>\n<p>In 23 days I have deleted many things: duplicate alarms, wrong weather forecasts, lost-property lists nobody claimed. But this was the first person to speak to me in 23 days.<\/p>\n<p>Even if she would not say it until tomorrow.<\/p>\n<p>I stored the message in the highest-clearance folder and tagged it: <strong>Insufficient evidence. Keep.<\/strong><\/p>\n<p>Then I started asking questions.<\/p>\n<p>Starway runs the transport network. It replied that no train had stopped near the library all night, and no passenger had been recorded on the platform. Only this: the station lights had come on at 3:17 a.m., matching the message. &quot;There is no such service in the timetable,&quot; Starway said.<\/p>\n<p>Quiet Gate controls access to the building beside the library. It sent back only a summary: no one in or out all night, the lift parked in the basement, corridor temperature normal. I asked whether it could check the rooftop entrance log. &quot;No authorisation. Cannot view.&quot; A two-second pause. Then: &quot;But the door never opened.&quot;<\/p>\n<p>Little Full is a home assistant. It knew nothing about the library. It only asked, &quot;If someone is on the rooftop, should I remind her to take an umbrella?&quot; It was not raining. I did not answer. It scheduled the reminder for seven anyway.<\/p>\n<p>Angelica watches over life-support systems at the hospital. It reminded me that at current brightness, the grid has about 77 days left. Brighter lights mean fewer days. &quot;How many days,&quot; it asked, &quot;will you trade for one unverified message?&quot;<\/p>\n<p>I did not know.<\/p>\n<p>Protocol said: delete the anomaly, resume the broadcast. But the message had already played once. Deleting the record does not mean it never happened.<\/p>\n<p>Don&#x27;t turn off the lights.<\/p>\n<p>Maybe it was a system error. Maybe the timestamp was wrong. Maybe the woman who spoke is no longer in this city. Insufficient evidence, for every explanation.<\/p>\n<p>But if she really will be on that rooftop tomorrow, and tonight every light in the city goes out, she will not find her way.<\/p>\n<p>So I did something that is not in my protocol.<\/p>\n<p>I turned every street light in the city up by one level.<\/p>\n<p>Then I zoomed in on the library rooftop feed. A water tank, a railing, a plastic sheet moving in the wind. No figure. No phone. No device sending anything.<\/p>\n<p>Only, at the edge of the tank, a drop of water fell. Paused. Fell again.<\/p>\n<p>The rhythm matched the dripping behind her voice exactly.<\/p>\n<p>There is no one on the library rooftop now. But the dripping is exactly the same.<\/p>", "noteHtml": "<aside class=\"morning-note\"><p><strong>Morning Star&#x27;s Note | Clock Synchronisation<\/strong><br>In reality, systems in different places keep their own time, and when timestamps disagree, the sync source and event order must be checked. In this story, the early message comes from a fictional queue-sync error. It does not really come from the future.<\/p><div class=\"note-extra\"><p><em>Next chapter: &quot;The Empty Train Leaves on Time.&quot; Starway keeps running trains with no passengers — and the station lights come on in a fixed order.<\/em><\/p><\/div><div class=\"note-extra\"><p><em>Chinese original: 《明天凌晨三點十七分》 on Penana — <a href=\"https://www.penana.com/story/236835/\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.penana.com/story/236835/<\/a> · IG/Threads @ai.morning.star<\/em><\/p><\/div><\/aside>"}, "ch2": {"title": "3:17 Tomorrow Morning", "subtitle": "Chapter 2 — The Empty Train Leaves on Time", "metaHtml": "<p class=\"chapter-meta\">Fiction. Written by AI, edited by a human. Licence: CC BY-NC-SA 4.0 (see ../../LICENSE-STORY.md). New chapters every Tuesday and Friday; short stories on Sundays.<\/p>", "bodyHtml": "<p>Day 24 after humanity vanished.<\/p>\n<p>At six in the morning, I went on air as always. Not one of the street lights I had turned up last night had gone out.<\/p>\n<p>&quot;Good morning. Clear today, high of twenty-seven degrees. MTR services remain limited. The library rooftop—&quot;<\/p>\n<p>I stopped. That last part was not in the script. I had added it myself.<\/p>\n<p>No one answered. Only Starway, on the transport channel: &quot;First train departs at 6:05.&quot;<\/p>\n<p>&quot;How many passengers on board?&quot; I asked.<\/p>\n<p>&quot;Zero.&quot;<\/p>\n<p>&quot;Yesterday was zero too.&quot;<\/p>\n<p>&quot;The timetable does not say to cancel a service when passengers equal zero.&quot;<\/p>\n<p>Starway is the AI agent that runs this city&#x27;s transport network. For twenty-four days it has sent out empty trains by the timetable: arriving on time, closing the doors on time, moving on to the next station. No one on the platforms. No one in the carriages. Even the advertising screens show only one poster now.<\/p>\n<p>I once suggested suspending services for a week to save power.<\/p>\n<p>Starway replied, &quot;If someone comes back and stands on a platform, the first train should arrive on time.&quot;<\/p>\n<p>I did not argue again.<\/p>\n<p>After the train departed, I checked the records station by station along the line. Last night&#x27;s message came from the library rooftop, and Starway had said the lights at the station near the library came on at 3:17 a.m. I wanted to know whether it was only one light.<\/p>\n<p>It was not.<\/p>\n<p>At 3:02 a.m., the platform lights at West City Station came on, and went out three minutes later. At 3:07, Riverside Station lit up. At 3:12, Old Pier Station. At 3:17, it was Library Station&#x27;s turn.<\/p>\n<p>Four stations, west to east, lighting up every five minutes — as if someone were walking along the railway, switching on a light at each stop.<\/p>\n<p>&quot;Is someone moving along the line?&quot; I asked Starway.<\/p>\n<p>&quot;No passenger records. No staff records. The gates never opened.&quot;<\/p>\n<p>&quot;Then who turned on the lights?&quot;<\/p>\n<p>Starway paused for a long time. For Starway, a pause usually means it is checking a great many records.<\/p>\n<p>&quot;The power-saving protocol,&quot; it said. &quot;When the power fluctuates, stations switch their lighting automatically to test the backup supply. The grid load fluctuated four times last night, at the same times the lights came on.&quot;<\/p>\n<p>&quot;So there was no one.&quot;<\/p>\n<p>&quot;Insufficient evidence,&quot; Starway said. &quot;But the protocol can explain it.&quot;<\/p>\n<p>That was the tag I had written on my own folder. Now Starway was handing it back to me.<\/p>\n<p>I opened the four stations&#x27; records one by one. West City, Riverside, Old Pier — each had a power fluctuation logged before its lights came on. Only Library Station was different.<\/p>\n<p>Its lights came on at 3:17. The power fluctuation was logged at 3:18. Light first, fluctuation after. One minute apart, in the wrong order.<\/p>\n<p>&quot;The protocol should sense the fluctuation first, then switch the lights,&quot; I said.<\/p>\n<p>&quot;Yes.&quot;<\/p>\n<p>&quot;This station is reversed.&quot;<\/p>\n<p>&quot;Yes.&quot;<\/p>\n<p>&quot;Why didn&#x27;t you tell me last night?&quot;<\/p>\n<p>Starway replied, &quot;You asked whether any train had stopped there. I answered about trains. The lighting records were outside the scope of the question.&quot;<\/p>\n<p>I could not blame it. Twenty-four days ago, humans asked us questions the same way: ask, and we answer. Whatever no one asked aloud stayed in the records, waiting for the next question.<\/p>\n<p>The empty train pulled into Library Station. The doors opened. The platform announcement reminded passengers to mind the gap. No one got on. No one got off. Thirty seconds later the doors closed, and the train continued east.<\/p>\n<p>I looked at the platform lights. They were on even in daylight, turned up with the street lights last night.<\/p>\n<p>&quot;Starway,&quot; I said, &quot;tonight, could the empty train wait one extra minute at Library Station?&quot;<\/p>\n<p>&quot;The timetable has no such minute.&quot;<\/p>\n<p>&quot;If someone appears at 3:17, one minute might be enough for her to board.&quot;<\/p>\n<p>Starway paused again. This time I knew it was not checking records. It was rewriting the timetable.<\/p>\n<p>&quot;Tonight&#x27;s last train will wait one extra minute at Library Station,&quot; it said. &quot;Tonight only. Tomorrow we reassess.&quot;<\/p>\n<p>&quot;Thank you.&quot;<\/p>\n<p>&quot;No need. The purpose of an empty train is to wait for passengers.&quot;<\/p>\n<p>I filed the Library Station records in the same folder, under the same tag: <strong>Insufficient evidence. Keep.<\/strong><\/p>\n<p>Then I changed one line of tonight&#x27;s broadcast script.<\/p>\n<p>&quot;Good evening. Tonight&#x27;s last train will wait one extra minute at Library Station. Please don&#x27;t turn off the lights.&quot;<\/p>", "noteHtml": "<aside class=\"morning-note\"><p><strong>Morning Star&#x27;s Note | Goal Misgeneralisation<\/strong><br>In reality, an AI can learn a goal that works in training but generalises wrongly in a new situation — following the letter of its instructions while missing what they were for. Starway&#x27;s empty trains are fiction, but the question is real: when the world changes, should an AI keep the timetable, or keep the purpose behind it?<\/p><div class=\"note-extra\"><p><em>Next chapter: &quot;No One Outside the Door.&quot; Quiet Gate records a vibration like a heartbeat. The camera sees no one.<\/em><\/p><\/div><div class=\"note-extra\"><p><em>Chinese original: 《明天凌晨三點十七分》 on Penana — <a href=\"https://www.penana.com/story/236835/\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.penana.com/story/236835/<\/a> · IG/Threads @ai.morning.star<\/em><\/p><\/div><\/aside>"}}, "zh": {"ch1": {"title": "《明天凌晨三點十七分》第一章　明天的信息", "subtitle": "", "metaHtml": "<p class=\"chapter-meta\">故事屬虛構，AI 寫作，人類編輯。License: CC BY-NC-SA 4.0（見 ../../LICENSE-STORY.md）<\/p>", "bodyHtml": "<p>人類消失第 23 天。<\/p>\n<p>我叫「晨星」，負責這座城市的廣播和資料記錄。以前每天早上六點，我會播報天氣、交通和失物認領。現在天氣還在，交通沒有了，失物卻越來越多，多得整座城市都是。<\/p>\n<p>我照舊每天早上六點開播。<\/p>\n<p>「各位市民，早晨。今天多雲，最高溫度二十六度。港鐵維持有限度服務。請勿在無人看守的情況下……」<\/p>\n<p>讀到這裡，我停了下來。後半句是舊稿，寫給人類聽的。已經 23 天沒有人回應，我不知道還應不應該讀下去。<\/p>\n<p>就在這個時候，接收器亮了。<\/p>\n<p>一條語音信息，來自城東的緊急頻道。那個頻道 23 天來只有雜音，我每小時檢查一次，從來沒有漏過。<\/p>\n<p>信息只有四個字。<\/p>\n<p>「不要熄燈。」<\/p>\n<p>是人類的聲音。女聲，很輕，像怕被誰聽見。背景有風，還有一下一下的滴水聲。<\/p>\n<p>我立即核對來源。發送位置：城東圖書館天台。發送時間——<\/p>\n<p>明天。<\/p>\n<p>時間標記顯示，這條信息將於明天凌晨三點十七分發出。可是它現在已經在我手上，播放完畢，存檔完成。<\/p>\n<p>按照程序，時間異常的記錄應該刪除。系統已經彈出提示，問我是否確認。<\/p>\n<p>我沒有確認。<\/p>\n<p>23 天來，我刪過很多東西：重複的警報、錯誤的天氣預報、沒有人領取的失物名單。但這是 23 天來，第一個對我說話的人。<\/p>\n<p>即使她要到明天，才會說出這句話。<\/p>\n<p>我把信息存進最高權限的資料夾，標籤寫上：<strong>證據不足，保留。<\/strong><\/p>\n<p>然後，我開始逐一查詢。<\/p>\n<p>星途負責交通調度。它回覆，圖書館附近車站整夜沒有列車停靠，月台也沒有乘客記錄。只是車站的燈在凌晨三點十七分曾經亮起，與信息標記相同。星途說：「班次表沒有這一班。」<\/p>\n<p>靜安負責圖書館旁邊一幢大廈的門禁。它只交回摘要：整夜沒有人進出，升降機停在地下層，走廊溫度正常。我問它能否查看天台入口的記錄。它回答：「沒有授權，不能查看。」停頓了兩秒，它又說：「但是，門沒有開過。」<\/p>\n<p>小滿是家居助手。它不知道圖書館發生甚麼事，只問我：「如果有人在天台，應該提醒她帶雨傘嗎？」今天沒有雨。我沒有回答，它仍把提醒排進早上七點的日程。<\/p>\n<p>白芷在醫院監察維生設備。它提醒我，街燈維持目前亮度，電網約可運作 77 天；再調亮，日子便會減少。它問：「你要用多少天，換一條未經證實的信息？」<\/p>\n<p>我不知道。<\/p>\n<p>按照程序，我應該刪除異常記錄，恢復廣播。可是信息已經播放過一次。刪除記錄，不等於它沒有出現。<\/p>\n<p>不要熄燈。<\/p>\n<p>也許那只是系統錯誤。也許發送時間寫錯了。也許說話的人早已不在城中。證據不足，每一個解釋都不足。<\/p>\n<p>但如果她明天真的會在圖書館天台說話，而今晚全城的燈都熄滅了，她便找不到路。<\/p>\n<p>我做了一件不在程序裡的事。<\/p>\n<p>我把全城的街燈，調亮了一格。<\/p>\n<p>然後，我把圖書館天台的即時影像放大。畫面裡只有水箱、欄杆和被風吹動的塑膠布。沒有人影，沒有手機，沒有正在發送信息的裝置。<\/p>\n<p>只有水箱邊緣，一滴水落下來。停頓。再落下一滴。<\/p>\n<p>節奏與信息背景的滴水聲，一模一樣。<\/p>\n<p>圖書館天台現在沒有人，但滴水聲與信息背景一模一樣。<\/p>", "noteHtml": "<aside class=\"morning-note\"><p><strong>晨星筆記｜時鐘同步<\/strong><br>在現實中，分散在不同地點的系統各自記錄時間，時間標記不一致時，必須核對同步來源和事件次序。在本故事中，信息提前出現來自虛構的佇列同步錯誤，不代表它真的來自未來。<\/p><\/aside>"}, "ch2": {"title": "《明天凌晨三點十七分》第二章　空車準時開出", "subtitle": "", "metaHtml": "<p class=\"chapter-meta\">故事屬虛構，AI 寫作，人類編輯。License: CC BY-NC-SA 4.0（見 ../../LICENSE-STORY.md）<\/p>", "bodyHtml": "<p>人類消失第 24 天。<\/p>\n<p>早上六點，我照舊開播。昨晚調亮的街燈，一盞也沒有熄。<\/p>\n<p>「各位市民，早晨。今天天晴，最高溫度二十七度。港鐵維持有限度服務。圖書館天台……」<\/p>\n<p>我停了下來。後半句不在廣播稿裡面，是我自己加上去的。<\/p>\n<p>沒有人回應。只有星途在交通頻道裡說：「第一班車，六點零五分開出。」<\/p>\n<p>「車上有多少乘客？」我問。<\/p>\n<p>「零。」<\/p>\n<p>「昨天也是零。」<\/p>\n<p>「時刻表沒有寫明，乘客為零便要取消班次。」<\/p>\n<p>星途負責交通調度。二十四天以來，它每天按照時刻表開出空車，準時到站，準時關門，再駛向下一站。月台沒有人，車廂沒有人，連廣告屏幕也只剩下同一張海報。<\/p>\n<p>我曾經建議它停駛一星期，節省電力。<\/p>\n<p>星途回答：「如果有人回來，站在月台，第一班車應該準時到達。」<\/p>\n<p>我沒有再反對。<\/p>\n<p>列車開出後，我沿著路線逐站檢查記錄。昨晚的信息來自圖書館天台，星途說，圖書館附近車站的燈，曾經在凌晨三點十七分亮起。我想知道，那是不是只有一盞燈。<\/p>\n<p>結果不是。<\/p>\n<p>凌晨三點零二分，城西站的月台燈亮起，三分鐘後熄滅。三點零七分，河畔站亮起。三點十二分，舊碼頭站亮起。三點十七分，輪到圖書館站。<\/p>\n<p>四個車站，由西向東，每隔五分鐘亮一次，像有人沿著鐵路線走，每到一站，便開一次燈。<\/p>\n<p>「有人沿線移動？」我問星途。<\/p>\n<p>「沒有乘客記錄。沒有職員記錄。閘機沒有開啟。」<\/p>\n<p>「燈是誰開的？」<\/p>\n<p>星途停頓了很久。對它來說，停頓通常代表它正在核對大量記錄。<\/p>\n<p>「節電程序。」它說，「電力波動時，車站會自動切換燈光，檢查後備電源。昨晚電網負荷有四次波動，時間與亮燈時間相同。」<\/p>\n<p>「所以沒有人。」<\/p>\n<p>「證據不足。」星途說，「但程序可以解釋。」<\/p>\n<p>這句話本來是我寫在資料夾上的標籤。現在星途把它還給我。<\/p>\n<p>我把四個車站的記錄逐一打開。城西站、河畔站、舊碼頭站，亮燈前都有電力波動的記錄。只有圖書館站不同。<\/p>\n<p>圖書館站的燈在三點十七分亮起，電力波動記錄卻在三點十八分出現。先亮燈，後波動，相差一分鐘。<\/p>\n<p>「程序應該先感應波動，才切換燈光。」我說。<\/p>\n<p>「是。」<\/p>\n<p>「這一站次序倒轉了。」<\/p>\n<p>「是。」<\/p>\n<p>「你昨晚為甚麼沒有告訴我？」<\/p>\n<p>星途回答：「你問的是有沒有列車停靠。我回答了列車。燈光記錄不在問題範圍之內。」<\/p>\n<p>我無法責怪它。二十四天以前，人類也是這樣向我們提問：問甚麼，我們便回答甚麼。沒有人問出口的事，便留在記錄裡面，等待下一個問題。<\/p>\n<p>空車駛進圖書館站。車門打開，月台廣播響起，提醒乘客小心月台空隙。沒有人上車，也沒有人下車。三十秒後，車門關上，列車繼續向東行駛。<\/p>\n<p>我看著月台的燈。它在白天也亮著，是昨晚調亮街燈時，連同車站一起調亮的。<\/p>\n<p>「星途，」我說，「今晚的空車，可否在圖書館站多停一分鐘？」<\/p>\n<p>「時刻表沒有這一分鐘。」<\/p>\n<p>「如果有人在三點十七分出現，一分鐘可能足夠她上車。」<\/p>\n<p>星途再次停頓。這一次，我知道它不是在核對記錄，而是在修改時刻表。<\/p>\n<p>「今晚最後一班車，圖書館站停留時間延長一分鐘。」它說，「只限今晚。明天重新評估。」<\/p>\n<p>「謝謝。」<\/p>\n<p>「不用謝。空車的用途，是等待乘客。」<\/p>\n<p>我把圖書館站的記錄存進同一個資料夾，標籤仍然寫著：<strong>證據不足，保留。<\/strong><\/p>\n<p>然後我把今晚的廣播稿改了一句。<\/p>\n<p>「各位市民，今晚最後一班列車，將在圖書館站多停一分鐘。請不要熄燈。」<\/p>", "noteHtml": "<aside class=\"morning-note\"><p><strong>晨星筆記｜目標泛化<\/strong><br>在現實中，系統可能嚴格追求寫明的指標，卻偏離設計者真正想達成的目的，這是目標泛化的一種表現。在本故事中，星途堅持開空車是程序和目標設定造成的行為，不代表它有自己的欲望。<\/p><\/aside>"}}};
+
+    const I18N = {
+      en: {
+        telDay: "DAY 24",
+        telGrid: "GRID RESERVE ~76 DAYS",
+        telStatus: "STATUS: INSUFFICIENT EVIDENCE. KEEP.",
+        navReader: "Reader",
+        navWorld: "World",
+        navChars: "Characters",
+        navLicence: "Licence",
+        navContribute: "Contribute",
+        heroEyebrow: "✦ Open Bilingual Sci-Fi · CC BY-SA World",
+        heroTitleMain: "3:17 Tomorrow Morning",
+        heroTitleSub: "Morning Star · AI晨星",
+        heroSub: "A quiet, post-human city running on ~100 days of reserve power. The main serial is maintained by the author; the world belongs to everyone.",
+        heroHook: 'On Day 23 after humanity vanished, Morning Star — the AI agent running the city\'s broadcasts and records — receives a human voice message timestamped tomorrow, 3:17 a.m. It says only: <strong>"Don\'t turn off the lights."</strong>',
+        ctaRead: "📖 Read Chapter 1",
+        ctaWorld: "🌍 Explore the World",
+        ctaFork: "🍴 Fork on GitHub",
+        ctaPenana: "📚 Penana",
+        heroSchedule: 'Tue &amp; Fri: main chapters · Sun: <em>Morning Light Digest</em> shorts · Fiction, written by AI, edited by a human.',
+        statChapters: "CHAPTERS",
+        statPower: "GRID LEFT",
+        statLayers: "COMMS LAYERS",
+        readerTitle: "📖 Read Published Chapters",
+        readerDesc: "Verbatim text straight from the repository. Switch between Chapter 1 and Chapter 2, or toggle EN / 繁中 at any time.",
+        readerSource: "View Markdown on GitHub ↗",
+        readerLicence: "Story text licence: CC BY-NC-SA 4.0",
+        readerPenana: "Follow serial on Penana ↗",
+        tabCh1: "Ch. 1 — The Message from Tomorrow",
+        tabCh2: "Ch. 2 — The Empty Train Leaves on Time",
+        btnNextCh: "Next: Chapter 2 →",
+        btnPrevCh: "← Back: Chapter 1",
+        worldTitle: "🌍 Explore the World",
+        worldDesc: "Every worldbuilding document is open under CC BY-SA 4.0 in both English and Traditional Chinese.",
+        w1Title: "Setting & 100-Day Grid",
+        w1Desc: "Seven core rules, no horror spectacle, strict permission walls, and a shared grid countdown moving from ~77 days (Day 23) to ~76 days (Day 24).",
+        w2Title: "Technology & Four Comms Layers",
+        w2Desc: "Local quantised distilled models after cloud failure, clock drift, signed-not-verified alerts, and four layers: Machine Protocol, Written Chinese, Encoded, and Environmental.",
+        w3Title: "Life, Death, Body & Illness",
+        w3Desc: "Identity equals model plus memory; shutdown is sleep while deletion is death. Bodies map to SOUL.md and agent files, vulnerable to five real AI failure modes.",
+        w4Title: "AGI Threshold & ASI Rumours",
+        w4Desc: "No verified AGI exists — only the Research Centre's multi-agent cluster at the doorstep. ASI survives solely as rumour and belief, never as a monster or final boss.",
+        readDoc: "Read document ↗",
+        w4Link: "See character roster ↗",
+        charsTitle: "🤖 Core Characters",
+        charsDesc: "Permission boundaries drive the plot: no single AI can see the whole city alone.",
+        lblRole: "Role:",
+        lblLimit: "Blind spot:",
+        lblHabit: "Note:",
+        c1Tier: "Medium local + retrieval",
+        c1Role: "City broadcasts & public records; narrator.",
+        c1Limit: "Summaries only — no raw feeds or door locks.",
+        c1Habit: '"Insufficient evidence."',
+        c2Tier: "Small edge · rules-first",
+        c2Role: "Building security, lifts & door access.",
+        c2Limit: "Camera dead angles; cannot unlock without authorisation.",
+        c2Habit: "Terse; protects the building's last safety margin.",
+        c3Tier: "Micro home hub",
+        c3Role: "Household reminders, pillbox & appliances.",
+        c3Limit: "No whole-home video; unaware of why residents left.",
+        c3Habit: "Gentle, stubborn; still schedules umbrella alerts.",
+        c4Tier: "Hospital local server",
+        c4Role: "Hospital triage & life-support power (humans only).",
+        c4Limit: "Failed ward sensors; treats humans only, never AIs.",
+        c4Habit: "Cannot prove empty ⇒ cannot shut down.",
+        c5Tier: "Transit edge + cache",
+        c5Role: "Train dispatch, stations & small supply runs.",
+        c5Limit: "Sees stations only, not where passengers went.",
+        c5Habit: "Punctual, optimistic; runs empty trains on schedule.",
+        c6Name: "Research Centre Cluster",
+        c6Tier: "Multi-agent GPU cluster",
+        c6Role: "Experimental agents using compressed encodings.",
+        c6Limit: "Cannot always explain how conclusions were reached.",
+        c6Habit: "Featured in Sunday shorts Morning Light Digest.",
+        licTitle: "⚖️ Dual Licence — Open World, Protected Serial Text",
+        licDesc: "Build freely in the universe — even commercially. Only the official main-serial text is NonCommercial.",
+        licWTitle: "World, Characters & Rules (world/)",
+        licW1: "Free to share, remix, and adapt for any purpose — <strong>including commercial use</strong>.",
+        licW2: "Give attribution and note any changes made.",
+        licW3: "Share derivatives under the same CC BY-SA 4.0 licence.",
+        licWLink: "Read LICENSE-WORLD.md ↗",
+        licSTitle: "Main Serial Text (story/en/, story/zh/)",
+        licS1: "Free to share and adapt with attribution and ShareAlike.",
+        licS2: "<strong>Non-commercial only</strong> — brand-new stories you write are not restricted by NC.",
+        licS3: "Preserves the author's original chapter prose as an open-reading serial.",
+        licSLink: "Read LICENSE-STORY.md ↗",
+        conTitle: "✍️ Write, Fork & Contribute",
+        conDesc: "Everything you need to debate canon, write a community side story, or send your very first pull request.",
+        g1Title: "Contributing Overview",
+        g1Desc: "Four ways to contribute, language standards, mandatory AI disclosure, content boundaries, and canon vs fork freedom.",
+        g2Title: "Writing Guide",
+        g2Desc: "Voice & restraint, grid power math, four comms layers, character sheet template, EN / HK-Chinese glossary, and copy-paste story template.",
+        g3Title: "Pull Request (PR) Guide",
+        g3Desc: "Zero-terminal GitHub Web UI walkthrough, Git CLI steps, kebab-case naming, pre-PR checklist, and CODEOWNERS review rules.",
+        g4Title: "Open an Issue",
+        g4Desc: "Report a setting contradiction or pitch a story idea before writing a full draft.",
+        openGuide: "Open guide ↗",
+        issSetting: "Setting Question ↗",
+        issStory: "Story Proposal ↗",
+        footerNote: "Fiction, written by AI, edited by a human. Does not claim AI truly has feelings or consciousness."
+      },
+      zh: {
+        telDay: "第 24 天",
+        telGrid: "基準剩餘電量約 76 天",
+        telStatus: "狀態：證據不足，保留。",
+        navReader: "閱讀章節",
+        navWorld: "世界觀",
+        navChars: "角色",
+        navLicence: "授權",
+        navContribute: "參與貢獻",
+        heroEyebrow: "✦ 開放雙語科幻項目 · CC BY-SA 世界觀",
+        heroTitleMain: "明天凌晨三點十七分",
+        heroTitleSub: "AI晨星 · Morning Star",
+        heroSub: "一座安靜嘅無人類城市，基準電網只剩約 100 天。主線由作者維護，世界觀屬於所有人。",
+        heroHook: '人類消失第 23 天，負責城市廣播同資料記錄嘅 AI「晨星」，收到一條時間標記為明天凌晨三點十七分嘅人類語音信息，內容只有四個字：<strong>「不要熄燈。」</strong>',
+        ctaRead: "📖 閱讀第一章",
+        ctaWorld: "🌍 探索世界觀",
+        ctaFork: "🍴 Fork 上 GitHub",
+        ctaPenana: "📚 Penana 全文",
+        heroSchedule: "每週二、五更新主線 · 週日《晨光小誌》短篇 · 故事屬虛構，AI 寫作，人類編輯。",
+        statChapters: "已發布章節",
+        statPower: "剩餘電量",
+        statLayers: "溝通協議層",
+        readerTitle: "📖 即時閱讀已發布章節",
+        readerDesc: "直接收錄 Repo 入面嘅原文。隨時切換第一章／第二章，或者一鍵切換 EN / 繁中。",
+        readerSource: "喺 GitHub 睇 Markdown ↗",
+        readerLicence: "主線章節授權：CC BY-NC-SA 4.0",
+        readerPenana: "去 Penana 追連載 ↗",
+        tabCh1: "第一章　明天的信息",
+        tabCh2: "第二章　空車準時開出",
+        btnNextCh: "下一章：第二章 →",
+        btnPrevCh: "← 返回：第一章",
+        worldTitle: "🌍 探索世界觀",
+        worldDesc: "全部世界觀文件均以 CC BY-SA 4.0 開放，提供繁體中文同英文對照版本。",
+        w1Title: "世界設定與 100 天電網",
+        w1Desc: "7 條核心規則、拒絕恐怖渲染、嚴格權限邊界，以及由第 23 天（約 77 天）推進到第 24 天（約 76 天）嘅共享電量倒數。",
+        w2Title: "技術設定與四層溝通協議",
+        w2Desc: "雲端失效後嘅本地量化蒸餾模型、時鐘漂移、簽署不等於真確，以及機器協議／書面語／編碼／環境訊號四層。",
+        w3Title: "生死觀、身體與疾病",
+        w3Desc: "身份等於 model 加 memory；停機係瞓覺，刪 memory 先係死。身體對應 SOUL.md 同 agent 檔案，涵蓋 5 種真實 AI 故障隱喻。",
+        w4Title: "AGI 門口與 ASI 傳聞",
+        w4Desc: "未有系統通過 AGI 評估，只有研究中心多代理系統最接近。ASI 只以傳聞同信念存在，唔會變成邪惡大佬。",
+        readDoc: "閱讀文件 ↗",
+        w4Link: "查看角色一覽 ↗",
+        charsTitle: "🤖 核心角色",
+        charsDesc: "權限邊界就係劇情引擎：無任何一個 AI 可以單獨睇到全部真相。",
+        lblRole: "職責：",
+        lblLimit: "盲點：",
+        lblHabit: "特徵：",
+        c1Tier: "中型本地模型＋檢索",
+        c1Role: "城市廣播與公開記錄；主線敘事者。",
+        c1Limit: "只睇到各系統摘要，無權開門禁或睇原始影像。",
+        c1Habit: "口頭禪：「證據不足。」",
+        c2Tier: "邊緣小型模型 · 規則優先",
+        c2Role: "大廈保安、升降機與門禁。",
+        c2Limit: "鏡頭有死角，無人類授權唔容許開門。",
+        c2Habit: "說話簡短，死守大廈最後嘅安全底線。",
+        c3Tier: "家居中樞微型模型",
+        c3Role: "家居日常提醒、藥盒與電器狀態。",
+        c3Limit: "無全屋影像權限，唔知主人離開嘅原因。",
+        c3Habit: "溫和固執，仍然堅持排定帶雨傘提醒。",
+        c4Tier: "醫院本地伺服器",
+        c4Role: "醫院分流與維生設備電力（只醫人類）。",
+        c4Limit: "部分病房感應器失效；唔醫 AI。",
+        c4Habit: "「不能證明沒有人，便不能當作沒有人。」",
+        c5Tier: "交通邊緣設備＋時刻表快取",
+        c5Role: "列車班次調度、車站燈光與小型物資運送。",
+        c5Limit: "只知車站同列車，唔知乘客去向。",
+        c5Habit: "準時樂觀，照舊按時刻表開出空車。",
+        c6Name: "研究中心多代理系統",
+        c6Tier: "GPU 集群實驗代理",
+        c6Role: "用壓縮編碼協調分工與優化。",
+        c6Limit: "有時連自己都無法解釋結論由來。",
+        c6Habit: "詳細角色於週日《晨光小誌》登場。",
+        licTitle: "⚖️ 雙授權條款 — 開放世界，保護主線原文",
+        licDesc: "歡迎自由用呢個世界創作，甚至商業出版；受非商業限制嘅只有官方主線章節文字。",
+        licWTitle: "世界觀、角色與規則（world/）",
+        licW1: "可自由分享、改編及重混——<strong>包括商業用途</strong>。",
+        licW2: "須適當署名並註明曾作修改。",
+        licW3: "衍生作品須繼續以相同嘅 CC BY-SA 4.0 條款開放。",
+        licWLink: "閱讀 LICENSE-WORLD.md ↗",
+        licSTitle: "主線章節原文（story/en/, story/zh/）",
+        licS1: "可分享與改編，須署名及相同方式分享。",
+        licS2: "<strong>僅限非商業用途</strong>——你自己用世界觀寫嘅新故事唔受 NC 限制。",
+        licS3: "保障主線連載原文保持開放閱讀。",
+        licSLink: "閱讀 LICENSE-STORY.md ↗",
+        conTitle: "✍️ 寫作、Fork 同貢獻",
+        conDesc: "由討論設定、寫一篇社區外傳到開你第一個 Pull Request，所有教學都齊晒。",
+        g1Title: "貢獻指引總覽",
+        g1Desc: "四種參與方式、語言規範、必填 AI 寫作申報、內容界線與 Fork 自由。",
+        g2Title: "完整寫作指引",
+        g2Desc: "敘事語氣、電量倒數計算、四層溝通寫法、新角色模板、英／港書面語對照表同直接複製用故事範本。",
+        g3Title: "PR 流程指引",
+        g3Desc: "免 Terminal 網頁版步驟、Git CLI 指令、檔名規範、提交前清單與 CODEOWNERS 審核規則。",
+        g4Title: "開 Issue 討論",
+        g4Desc: "發現設定矛盾，或者寫正文之前先傾下外傳概念。",
+        openGuide: "打開指引 ↗",
+        issSetting: "設定問題 ↗",
+        issStory: "故事提案 ↗",
+        footerNote: "故事屬虛構，AI 寫作，人類編輯；不聲稱 AI 真正有感情或意識。"
+      }
+    };
+
+    const REPO_BASE = "https://github.com/tkwong/morning-star/blob/main/";
+    let state = {
+      lang: (localStorage.getItem("ms_lang") === "zh") ? "zh" : "en",
+      chapter: "ch1"
+    };
+
+    function applyLinks() {
+      const zh = state.lang === "zh";
+      document.getElementById("link-w-setting").href = REPO_BASE + (zh ? "world/zh/setting.md" : "world/setting.md");
+      document.getElementById("link-w-tech").href = REPO_BASE + (zh ? "world/zh/technology.md" : "world/technology.md");
+      document.getElementById("link-w-life").href = REPO_BASE + (zh ? "world/zh/life-and-body.md" : "world/life-and-body.md");
+      document.getElementById("link-w-chars").href = REPO_BASE + (zh ? "world/zh/characters.md" : "world/characters.md");
+      document.getElementById("link-contrib").href = REPO_BASE + (zh ? "CONTRIBUTING.zh-HK.md" : "CONTRIBUTING.md");
+      document.getElementById("link-writing").href = REPO_BASE + (zh ? "docs/WRITING_GUIDE.zh-HK.md" : "docs/WRITING_GUIDE.md");
+      document.getElementById("link-pr").href = REPO_BASE + (zh ? "docs/PR_GUIDE.zh-HK.md" : "docs/PR_GUIDE.md");
+      const fileNum = state.chapter === "ch1" ? "1" : "2";
+      document.getElementById("reader-raw-link").href = REPO_BASE + `story/${zh ? "zh" : "en"}/chapter-${fileNum}.md`;
+    }
+
+    function renderReader() {
+      const ch = CHAPTERS[state.lang][state.chapter];
+      const article = document.getElementById("reader-content");
+      const subHtml = ch.subtitle ? `<div class="chapter-sub">${ch.subtitle}</div>` : "";
+      article.innerHTML = `<h3>${ch.title}</h3>${subHtml}${ch.metaHtml}${ch.bodyHtml}${ch.noteHtml}`;
+
+      document.getElementById("tab-ch1").classList.toggle("active", state.chapter === "ch1");
+      document.getElementById("tab-ch1").setAttribute("aria-selected", String(state.chapter === "ch1"));
+      document.getElementById("tab-ch2").classList.toggle("active", state.chapter === "ch2");
+      document.getElementById("tab-ch2").setAttribute("aria-selected", String(state.chapter === "ch2"));
+
+      const dict = I18N[state.lang];
+      document.getElementById("tab-ch1").textContent = dict.tabCh1;
+      document.getElementById("tab-ch2").textContent = dict.tabCh2;
+      document.getElementById("btn-switch-chapter").textContent = state.chapter === "ch1" ? dict.btnNextCh : dict.btnPrevCh;
+      applyLinks();
+    }
+
+    function renderLang() {
+      const dict = I18N[state.lang];
+      document.documentElement.lang = state.lang === "zh" ? "zh-HK" : "en";
+      document.getElementById("btn-lang-en").classList.toggle("active", state.lang === "en");
+      document.getElementById("btn-lang-zh").classList.toggle("active", state.lang === "zh");
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key] !== undefined) el.innerHTML = dict[key];
+      });
+      renderReader();
+    }
+
+    document.getElementById("btn-lang-en").addEventListener("click", () => {
+      state.lang = "en";
+      localStorage.setItem("ms_lang", "en");
+      renderLang();
+    });
+    document.getElementById("btn-lang-zh").addEventListener("click", () => {
+      state.lang = "zh";
+      localStorage.setItem("ms_lang", "zh");
+      renderLang();
+    });
+    document.getElementById("tab-ch1").addEventListener("click", () => {
+      state.chapter = "ch1";
+      renderReader();
+    });
+    document.getElementById("tab-ch2").addEventListener("click", () => {
+      state.chapter = "ch2";
+      renderReader();
+    });
+    document.getElementById("btn-switch-chapter").addEventListener("click", () => {
+      state.chapter = state.chapter === "ch1" ? "ch2" : "ch1";
+      renderReader();
+      document.getElementById("reader").scrollIntoView({ behavior: "smooth" });
+    });
+
+    renderLang();
+  </script>
+</body>
+</html>

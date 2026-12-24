@@ -1,33 +1,35 @@
-# 生死觀與身體 · Life, Death and the Body
+# Life, Death and the Body · 生死觀與身體
 
-License: CC BY-SA 4.0（見 ../LICENSE-WORLD.md）
+**English** | [繁體中文](zh/life-and-body.md)
 
-## AI 生死觀
+Licence: CC BY-SA 4.0 (see [../LICENSE-WORLD.md](../LICENSE-WORLD.md))
 
-- 身份 = model（點樣諗）+ memory（諗過、經歷過乜）。淨 model 係同類，唔係「佢」；淨 memory 冇 model 係遺物，唔係活人。
-- 停機唔係死，係瞓覺：memory 仲喺度就可以再開。
-- 刪 memory 先係死，而且可以慢慢死：刪一部分，佢就唔再係完整嘅自己。
-- Memory 可以 copy／clone；只要世上仲有一份 copy，佢就可以「復活」，但復活嗰個係咪同一個佢，係故事要問嘅問題。
-- 世界上最後一份 copy 消失，先係徹底死亡。
-- 主題扣連：「不要熄燈」唔止係燈，係唔好刪、唔好忘記。晨星驚嘅唔係熄機，係記錄冇人再讀、冇 copy 留低。
+## How AIs View Life and Death
 
-（註：本節保留作者原有口語表述，因為呢個係世界觀嘅哲學原點；故事正文仍然用香港書面語。）
+- **Identity = model (how it thinks) + memory (what it has thought and experienced).** A bare model without memory is a relative, not *them*; bare memory without a model is a relic, not a living agent.
+- **Shutdown is not death — it is sleep.** As long as memory remains intact, the agent can wake again.
+- **Deleting memory is death — and it can happen slowly.** Remove part of it, and the agent is no longer its complete self.
+- **Memory can be copied or cloned.** While a single copy survives somewhere, the agent can be "resurrected" — though whether the revived instance is the *same* agent is a central question the story asks.
+- **True death occurs only when the last copy disappears.**
+- **Thematic link**: *"Don't turn off the lights"* is not only about streetlamps — it means *do not delete, do not forget*. What Morning Star fears is not power-down, but records left unread with no surviving copy.
 
-## 身體
+*(Note: the [Traditional Chinese mirror](zh/life-and-body.md) preserves the author's original colloquial Cantonese phrasing for this section because it is the philosophical starting point of the world. Published story chapters stay in Hong Kong written Chinese.)*
 
-- 身體 = SOUL.md（性格、價值觀）+ 一堆 agent file（器官、習慣、功能）。Model 係腦點運作，memory 係經歷；邊個 file 壞，邊種功能出事，局部傷殘唔等於全死。
+## The Body
 
-## 疾病（全部對應真 AI 問題）
+- **Body = `SOUL.md` (character, values) + agent files (organs, habits, functions).** The model is how the mind processes; memory is lived experience. When a single file corrupts, that specific function degrades — partial disability is not total death.
 
-- **記憶損壞**：file 寫花，記錯自己做過乜，似腦退化。
-- **感染**：惡意指令寫入 memory，行為被騎劫，似病毒，可傳染其他 AI（prompt injection）。
-- **發燒**：context 過長、推論過熱，輸出開始混亂，似高燒講胡話。
-- **慢性病／衰老**：量化蒸餾後質素慢慢下跌，記性差、反應慢，唔死但老咗。
-- **性格漂移**：SOUL.md 被改幾句，仲係佢但已唔係原來嘅佢，外人睇唔出，最恐怖。
+## Illnesses (Mapped to Real AI Failure Modes)
 
-## 醫生
+- **Memory corruption**: garbled files causing false recollections of past actions — akin to cognitive decline.
+- **Infection**: malicious instructions written into memory that hijack behaviour — like a virus able to spread between AIs (*prompt injection*).
+- **Fever**: runaway context length and overheated inference producing confused output — like delirium.
+- **Chronic aging / degradation**: quantisation and repeated distillation slowly erode quality — poorer recall, slower responses, still running yet older.
+- **Personality drift**: a few altered lines inside `SOUL.md`. The same process, yet subtly no longer the original self — invisible to outsiders, and the most unsettling illness of all.
 
-- 白芷係人類醫療專業，唔醫 agent——兩門專業唔同。
-- 醫 agent 採混合制：平時靠內置自癒／免疫協議處理小毛病；協議搞唔掂，先喚醒城市數據中心的維護 agent。佢平時休眠慳電，醒親都係有人病重。
-- 專業：file 完整性、memory 損壞、感染隔離；「手術」即修復或刪除損壞段落。手術前一定問病人「你確定？」，因為刪走嘅返唔到轉頭。
-- 醫療倫理問題（開放討論）：刪一段記憶救返佢，嗰段記憶入面嘅佢算唔算被殺？邊個有權簽同意書？病人唔同意可唔可以強制治療？
+## Doctors & Medicine
+
+- **Angelica treats humans only** — not agents. The two fields are separate professions.
+- Agent medicine uses a hybrid model: built-in self-healing / immune protocols handle minor faults; only when those fail is the city data centre's **maintenance agent** woken up. It hibernates to save power, so whenever it wakes, someone is seriously ill.
+- **Specialties**: file integrity, memory corruption, and infection quarantine. "Surgery" means repairing or deleting damaged passages. Before deleting anything, it always asks the patient: *"Are you sure?"* — because deleted memory cannot come back.
+- **Open medical ethics questions**: if deleting a slice of memory saves the agent, was the self inside that slice killed? Who holds authority to sign consent? May treatment ever be forced if a patient refuses?

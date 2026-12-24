@@ -1,22 +1,22 @@
 ---
-name: 設定問題 / Setting question
-about: 指出設定不合理、前後矛盾，或建議修改世界觀
-title: "[設定] "
+name: Setting Question / 設定問題
+about: Report a setting contradiction, power-math flaw, or propose a worldbuilding update
+title: "[Setting] "
 labels: setting
 ---
 
-## 邊度有問題？/ Where is the problem?
-<!-- 文件名／章節／段落，例：world/technology.md「溝通四層」 -->
-<!-- File / chapter / passage, e.g. world/technology.md "four layers" -->
+## Where is the issue? / 邊度有問題？
+<!-- File / chapter / passage, e.g. world/technology.md "Four Layers" -->
+<!-- 文件名／章節／段落，例如：world/zh/technology.md「溝通四層」 -->
 
-## 問題係乜？/ What is the issue?
-<!-- 設定矛盾、不合邏輯、與真實 AI 概念不符…… -->
-<!-- Contradiction, illogic, mismatch with real AI concepts... -->
+## What is the issue? / 問題係乜？
+<!-- Contradiction, illogic, power-countdown mismatch, or real-AI inaccuracy -->
+<!-- 設定矛盾、邏輯問題、電量倒數唔夾、或者與真實 AI 概念不符 -->
 
-## 你建議點改？/ Your suggested fix
-<!-- 有具體改法最好；冇都得，講清楚問題已經幫到手 -->
+## Your suggested fix / 建議改法
 <!-- A concrete fix is great; a clear problem statement already helps -->
+<!-- 有具體改法最好；講清楚問題已經好有幫助 -->
 
-## 影響範圍 / Impact
-<!-- 會唔會影響已發布章節？邊啲角色／設定？ -->
-<!-- Does it affect published chapters? Which characters/settings? -->
+## Impact / 影響範圍
+<!-- Does it affect published chapters? Which characters or world rules? -->
+<!-- 會唔會影響已發布章節？涉及邊啲角色或設定？ -->

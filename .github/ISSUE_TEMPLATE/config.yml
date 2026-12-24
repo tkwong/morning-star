@@ -1,0 +1,14 @@
+blank_issues_enabled: true
+contact_links:
+  - name: "🌐 Homepage & Bilingual Reader / 雙語主頁及閱讀器"
+    url: https://tkwong.github.io/morning-star/
+    about: Read published English & Chinese chapters online.
+  - name: "📚 Penana Serial / Penana 中文全文連載"
+    url: https://www.penana.com/story/236835/
+    about: Follow Tuesday & Friday updates and Sunday shorts on Penana.
+  - name: "✍️ Writing Guide / 完整寫作指引"
+    url: https://github.com/tkwong/morning-star/blob/main/docs/WRITING_GUIDE.md
+    about: Tone, grid power countdown, glossary, character template, and story header.
+  - name: "🔀 PR Guide / PR 流程指引"
+    url: https://github.com/tkwong/morning-star/blob/main/docs/PR_GUIDE.md
+    about: Step-by-step GitHub Web UI & Git CLI submission instructions.

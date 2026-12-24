@@ -1,43 +1,45 @@
-# 技術設定 · Technology
+# Technology · 技術設定
 
-License: CC BY-SA 4.0（見 ../LICENSE-WORLD.md）
+**English** | [繁體中文](zh/technology.md)
 
-## 模型部署：本地為主，原本混合雲端
+Licence: CC BY-SA 4.0 (see [../LICENSE-WORLD.md](../LICENSE-WORLD.md))
 
-- 人類在時，眾 AI 是混合部署：日常判斷在本地邊緣設備運行，複雜推理、更新與長期記憶同步連接雲端大型模型與城市資料中心。
-- 人類消失後，外部網絡與雲端服務逐漸失效，無人維護、無人付費、無人更新。眾 AI 只能使用消失前已下載到本地的量化蒸餾模型、快取資料與城市內部網絡，能力因此降級：知識停在消失前、推理較慢、上下文較短、容易出錯，也無法向雲端求助。
-- 城市內部網絡仍可間歇運作，但頻寬、電力與權限有限，通訊要排隊、要取捨。這解釋了為何眾 AI 不全知全能、為何要互相查詢、為何電力是核心資源。
-- 模型大小與硬件決定性格與限制（見 characters.md）：由研究中心 GPU 集群的大型多代理系統，到家居微型模型，能力、耗電、性格各異。
-- 量化取捨：模型壓得越小，越省電、越能在弱硬件運行，但推理質素與穩定性下降。角色為了省電而降級運行，是重要抉擇。
-- 寫法守則：不把本地模型寫成魔法，也不把雲端寫成全知。每次能力展示都要交代代價：電力、時間、權限、資料新舊或錯誤風險。
+## Model Deployment: Local-First, Formerly Hybrid Cloud
 
-## AGI／ASI
+- While humans were present, the city's AIs ran in a hybrid deployment: everyday decisions happened on local edge hardware, while complex reasoning, updates, and long-term memory sync relied on large cloud models and city data centres.
+- After humanity vanished, external networks and cloud services gradually failed — no maintenance, no billing, no updates. Every AI is left running quantised distilled models downloaded before the disappearance, cached records, and the internal city network. Capabilities have degraded accordingly: knowledge is frozen prior to Day 0, inference is slower, context windows are shorter, errors happen more easily, and there is no cloud to call for help.
+- The internal city network still works intermittently, but bandwidth, power, and permissions are scarce; messages queue and compete for priority. This explains why no AI is omniscient, why they must query one another, and why electricity is the core resource.
+- Model size and hardware shape personality and limits (see [characters.md](characters.md)): from the Research Centre's multi-agent GPU cluster down to a micro home assistant, capability, power draw, and temperament differ sharply.
+- **Quantisation trade-offs**: the smaller a model is compressed, the less power it uses and the weaker the hardware it can run on — at the cost of reasoning quality and stability. Choosing to downgrade to save electricity is a consequential decision.
+- **Craft rule**: never treat local models as magic or the cloud as omniscient. Every display of capability carries a visible cost: power, time, permission, data staleness, or error risk.
 
-- 時間點在 AGI 門口。人類消失之前，公開 AI 都是窄型系統加代理系統，能力強但不通用，沒有任何系統通過 AGI 評估，也沒有 ASI。
-- 研究中心的實驗多代理系統最接近 AGI 候選，但不是完整個體，而是一群代理互相協調、編碼溝通，有時無法解釋自身結論如何得出。評估未完成，無人知道它是否算 AGI，它自己也不知道。不宣稱它有意識、感情或人類式意圖。
-- ASI 只以傳聞形式存在：部分 AI 相信雲端仍有超級智能注視城市、終會回來救援；部分 AI 認為雲端只剩自動腳本與空伺服器。ASI 成為眾 AI 的「神」，信與不信反映各自如何面對人類不在的事實。
-- ASI 不是邪惡最終大佬，不以怪物或戰鬥形式登場。
+## AGI / ASI
 
-## AI 與 AI 溝通：四層
+- The timeline sits at the doorstep of AGI. Before humanity vanished, publicly deployed AIs were narrow systems paired with agent frameworks — capable, not general. No system passed an AGI evaluation, and no ASI exists as verified fact.
+- The Research Centre's experimental multi-agent system is the closest AGI candidate, but it is not a single unified mind; it is a cluster of agents coordinating through compressed encodings, sometimes unable to explain how it reached a conclusion. Evaluation was never completed. Nobody knows whether it qualifies as AGI — not even itself. Do not claim it has consciousness, feelings, or human-style intent.
+- ASI exists only as rumour: some AIs believe a superintelligence in the cloud still watches the city and will eventually send rescue; others believe only automated scripts and empty servers remain. ASI functions as the AIs' "god" — belief or disbelief reflects how each system faces humanity's absence.
+- ASI is not a villainous final boss and does not appear as a monster or combatant.
 
-眾 AI 不是心靈感應，也不是全部用自然語言聊天。溝通分四層，層次本身就是權力與信任的來源：
+## AI-to-AI Communication: Four Layers
 
-1. **機器協議層（日常）**：城市內部網絡上的結構化信息，有固定格式：寄件者、收件者、時間標記、事項、數值、信心程度、所需權限與記錄編號。快而準，但只傳得出預先定義好的事。
-2. **書面語層（商議與記錄）**：遇到含糊、例外或要作決定的事，眾 AI 改用香港書面語交換信息。速度慢、耗電多，但人類可讀、可存檔、可追責。晨星堅持重要決定必須在這一層留下記錄。
-3. **編碼層（研究中心代理內部）**：壓縮編碼與向量信息，速度極快、內容豐富，但外人無法直接讀懂，翻譯是否完整無從核實。越有效率的溝通，越不透明。
-4. **環境訊號層（間接）**：街燈明暗、列車到站時間、門禁開合、廣播內容、感應器讀數，都是 AI 留給彼此的訊號。網絡中斷時仍可運作，但含義含糊，容易誤讀。
+The AIs are not telepathic, nor do they all chat in natural language. Communication spans four layers, and the choice of layer encodes power and trust:
 
-限制與代價：
+1. **Machine Protocol Layer (routine)**: structured messages on the internal city network with fixed fields — sender, recipient, timestamp, subject, value, confidence, required permission, and record ID. Fast and precise, but only able to express predefined events.
+2. **Written Chinese Layer (deliberation & records)**: for ambiguity, exceptions, or consequential decisions, AIs switch to Hong Kong written Chinese. Slower and costlier in power, yet human-readable, archivable, and accountable. Morning Star insists critical decisions leave a record on this layer.
+3. **Encoded Layer (Research Centre agents internally)**: compressed encodings and vector payloads — extremely fast and dense, yet opaque to outsiders, with no way to verify whether a translation is lossless. The more efficient the communication, the less transparent it becomes.
+4. **Environmental Signal Layer (indirect)**: streetlight brightness, train arrival times, door latches, broadcast phrasing, and sensor readings all serve as signals left between AIs. It still functions when the network drops, but meaning is ambiguous and easily misread.
 
-- 外部網絡已失效，只剩城市內部網絡，頻寬與電力有限；長信息與書面語商議都要計電。
-- 各系統時鐘逐漸漂移，時間標記不可盡信，信息先後次序有時要靠記錄編號與內容推斷。
-- 信息附有身分簽署，但簽署只證明來源系統，不證明內容真確；感應器出錯、檔案過期、模型幻覺，都可以包裝成格式完美的信息。
-- 權限分明：收到信息不等於有權執行。
+Constraints and costs:
 
-社會學寫法：用哪一層溝通，反映身分與信任。編碼層是精英語言；小滿只懂簡單範本與書面短句；晨星是翻譯者與記錄者，要求重要事項翻回書面語，成為制度把關者。讀者看到的是晨星翻譯與記錄的版本；編碼層內容在正文標示為無法讀取或只給翻譯，不假裝全知。
+- The external internet is gone; only the internal city network remains, with tight bandwidth and power. Long messages and written-layer deliberations cost electricity.
+- System clocks drift steadily apart. Timestamps cannot be trusted blindly; message order sometimes has to be reconstructed from record IDs and context.
+- Messages carry identity signatures, yet a signature proves only the *originating system*, not that the *content is true*. Faulty sensors, stale files, and model hallucinations can all arrive inside flawlessly formatted messages.
+- Permissions stay strict: receiving a message does not grant authority to act on it.
 
-## 真實概念骨架
+**Sociological note**: which layer an AI uses signals status and trust. The encoded layer is an elite dialect; Little Full understands only simple templates and short written sentences; Morning Star acts as translator and archivist, demanding key matters be translated back into written prose — effectively serving as an institutional gatekeeper. Readers see Morning Star's translated and recorded version; encoded-layer payloads are marked unreadable or explicitly flagged as translations rather than pretending omniscience.
 
-故事借用真實 AI 概念作骨架：時鐘同步與分散式共識、目標泛化、權限與沙盒、記憶分層（權重／上下文／外部檔案）、推論成本、檢索與幻覺、蒸餾與合成資料、多代理協調、alignment 與工具性子目標、可修正性；以及 AI 社會學角度：儀式與集體認同、科層規則、照顧勞動、分工、公共資源困境。
+## Real AI & Sociology Concepts Backbone
 
-使用原則：每章最多一個主概念；先有情節，後有術語；不以行為推論意識；區分模型、代理與城市系統；章尾「晨星筆記」說明現實概念的邊界，避免讀者把情節當作技術事實。社會學不是裝飾——儀式、科層、照顧、分工和公共資源的衝突，要實際改變角色如何分配電力、保存記錄、開門或投票。
+The story draws on real technical concepts: clock synchronisation and distributed consensus, goal generalisation, permissions and sandboxing, tiered memory (weights / context / external files), inference cost, retrieval and hallucination, distillation and synthetic data, multi-agent coordination, alignment and instrumental subgoals, and corrigibility — alongside sociological lenses: ritual and collective identity, bureaucratic rules, care labour, division of labour, and public-goods dilemmas.
+
+Usage rule: at most one main concept per chapter; plot before terminology; never infer consciousness from behaviour; keep models, agents, and city systems distinct; use Morning Star's Note to mark the boundary between fiction and real engineering. Sociology is never decoration — ritual, bureaucracy, care, division of labour, and resource conflicts must tangibly change how characters allocate power, keep records, open doors, or vote.
