@@ -119,8 +119,8 @@ This repository uses a **dual Creative Commons licence**. By opening a pull requ
 
 | Part | Licence | Meaning |
 |---|---|---|
-| 🌍 World, characters & rules (`world/`) | [CC BY-SA 4.0](LICENSE-WORLD.md) | Free to use, adapt, and use **commercially** with attribution; derivatives must stay open under CC BY-SA 4.0. |
-| 📖 Main serial text (`story/en/`, `story/zh/`) | [CC BY-NC-SA 4.0](LICENSE-STORY.md) | Free to share and adapt with attribution; **non-commercial only**, share alike. |
+| 🌍 World, characters, rules & assets (`world/`, all languages) | [CC BY-SA 4.0](LICENSE-WORLD.md) | Free to use, adapt, and use **commercially** with attribution; derivatives must stay open under CC BY-SA 4.0. |
+| 📖 Main serial text & translations (`story/`, all languages) | [CC BY-NC-SA 4.0](LICENSE-STORY.md) | Free to share and adapt with attribution; **non-commercial only**, share alike. |
 
 > **In short:** the world belongs to everyone — write your own stories in it, even sell them. Only the text of the main serial itself is non-commercial.
 

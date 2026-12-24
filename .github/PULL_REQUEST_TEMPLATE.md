@@ -29,5 +29,5 @@
 - [ ] No unpublished spoilers, copied text, or broken links / 冇劇透、侵權抄襲或無效連結
 
 ## Dual Licence Confirmation / 雙授權確認
-- [ ] I confirm that worldbuilding contributions (`world/`, `world/zh/`) are licensed under **CC BY-SA 4.0**, and story text (`story/`) under **CC BY-NC-SA 4.0** (unless explicitly stated otherwise for my community piece).
-- [ ] 我確認世界觀貢獻以 **CC BY-SA 4.0** 授權，故事原文以 **CC BY-NC-SA 4.0** 授權（除非我在外傳檔頭另有兼容聲明）。
+- [ ] I confirm that worldbuilding contributions (`world/`, all language editions) are licensed under **CC BY-SA 4.0**, and story text/translations (`story/`, incl. `story/community/`, all language editions) under **CC BY-NC-SA 4.0** (unless explicitly stated otherwise for my community piece).
+- [ ] 我確認世界觀貢獻（`world/` 全部語言版本）以 **CC BY-SA 4.0** 授權，故事原文及譯本（`story/` 及 `story/community/` 全部語言版本）以 **CC BY-NC-SA 4.0** 授權（除非我在外傳檔頭另有兼容聲明）。

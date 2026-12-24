@@ -73,7 +73,7 @@ Undeclared PRs will not be merged. Disclosure never hurts selection; concealment
 ## ⚖️ Licence
 
 By submitting a pull request, you agree that:
-- Worldbuilding, rules, and character definitions (`world/`, `world/zh/`) are licensed under **[CC BY-SA 4.0](LICENSE-WORLD.md)**.
-- Story texts (`story/`) are licensed under **[CC BY-NC-SA 4.0](LICENSE-STORY.md)** (unless you explicitly specify another compatible licence for your standalone community piece).
+- Worldbuilding, rules, character definitions, and brand assets (`world/`, all current and future language editions) are licensed under **[CC BY-SA 4.0](LICENSE-WORLD.md)**.
+- Story texts and translations (`story/`, all current and future language editions, including `story/community/`) are licensed under **[CC BY-NC-SA 4.0](LICENSE-STORY.md)** (unless you explicitly specify another compatible licence for your standalone community piece).
 
 Read the full texts in [LICENSE-WORLD.md](LICENSE-WORLD.md) and [LICENSE-STORY.md](LICENSE-STORY.md).

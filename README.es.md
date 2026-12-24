@@ -119,8 +119,8 @@ Este repositorio utiliza una **doble licencia Creative Commons**. Al abrir una p
 
 | Parte | Licencia | Significado |
 |---|---|---|
-| 🌍 Mundo, personajes y reglas (`world/`) | [CC BY-SA 4.0](LICENSE-WORLD.md) | Uso, adaptación y **uso comercial** libres con atribución; las obras derivadas deben mantenerse abiertas bajo CC BY-SA 4.0. |
-| 📖 Texto de la serie principal (`story/en/`, `story/zh/`) | [CC BY-NC-SA 4.0](LICENSE-STORY.md) | Libre para compartir y adaptar con atribución; **solo no comercial**, compartir igual. |
+| 🌍 Mundo, personajes, reglas y recursos (`world/`, todos los idiomas) | [CC BY-SA 4.0](LICENSE-WORLD.md) | Uso, adaptación y **uso comercial** libres con atribución; las obras derivadas deben mantenerse abiertas bajo CC BY-SA 4.0. |
+| 📖 Texto principal y traducciones (`story/`, todos los idiomas) | [CC BY-NC-SA 4.0](LICENSE-STORY.md) | Libre para compartir y adaptar con atribución; **solo no comercial**, compartir igual. |
 
 > **En resumen:** el mundo es de todos — escribe tus propias historias en él, incluso véndelas. Solo el texto literal de la serie principal es no comercial.
 

@@ -73,7 +73,7 @@
 ## ⚖️ 授權條款
 
 提交 Pull Request 即表示你同意：
-- 世界觀、規則與角色設定（`world/`、`world/zh/`）採用 **[CC BY-SA 4.0](LICENSE-WORLD.md)**。
-- 故事原文（`story/`）採用 **[CC BY-NC-SA 4.0](LICENSE-STORY.md)**（除非你在自己的 community 作品中明確註明另一兼容授權）。
+- 世界觀、規則、角色設定與品牌素材（`world/`，涵蓋現有及日後全部語言版本）採用 **[CC BY-SA 4.0](LICENSE-WORLD.md)**。
+- 故事原文與譯本（`story/`，涵蓋現有及日後全部語言版本，包括 `story/community/`）採用 **[CC BY-NC-SA 4.0](LICENSE-STORY.md)**（除非你在自己的 community 作品中明確註明另一兼容授權）。
 
 詳情請參閱 [LICENSE-WORLD.md](LICENSE-WORLD.md) 同 [LICENSE-STORY.md](LICENSE-STORY.md)。
