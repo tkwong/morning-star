@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Morning Star App Icon">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111d36"/>
+      <stop offset="100%" stop-color="#070c17"/>
+    </linearGradient>
+    <radialGradient id="amberHalo" cx="50%" cy="46%" r="44%">
+      <stop offset="0%" stop-color="#ffd580" stop-opacity="0.48"/>
+      <stop offset="45%" stop-color="#f5b95b" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#f5b95b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cyanTint" cx="76%" cy="80%" r="46%">
+      <stop offset="0%" stop-color="#7cc7ff" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#7cc7ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="starGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff1cc"/>
+      <stop offset="55%" stop-color="#f5b95b"/>
+      <stop offset="100%" stop-color="#d98a2b"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded-square midnight badge -->
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#bgGrad)" stroke="#253759" stroke-width="4"/>
+
+  <!-- Soft atmospheric glow halos -->
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#amberHalo)"/>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#cyanTint)"/>
+
+  <!-- Subtle crescent streetlamp halo arc -->
+  <path d="M84 156 A52 52 0 1 1 178 136" fill="none" stroke="#f5b95b" stroke-opacity="0.32" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Minimalist 4-point morning star -->
+  <path d="M128 46 L143 105 L202 120 L143 135 L128 194 L113 135 L54 120 L113 105 Z" fill="url(#starGrad)"/>
+
+  <!-- Inner highlight core -->
+  <circle cx="128" cy="120" r="10" fill="#fff8e6"/>
+
+  <!-- Faint horizon / platform rail -->
+  <line x1="68" y1="204" x2="188" y2="204" stroke="#2c446e" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Tiny cyan 03:17 pulse accent -->
+  <circle cx="182" cy="70" r="8" fill="#7cc7ff"/>
+  <circle cx="182" cy="70" r="15" fill="#7cc7ff" fill-opacity="0.22"/>
+</svg>

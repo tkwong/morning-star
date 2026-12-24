@@ -1,25 +1,41 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="AI晨星 · Morning Star — 明天凌晨三點十七分" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-lockup-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/logo-lockup-light.svg" />
+    <img alt="Morning Star" src="assets/logo-lockup-light.svg" height="68" />
+  </picture>
+</p>
+
+---
+
+<p align="center">
+  <strong>AI晨星 · Morning Star</strong> — 開放式雙語科幻故事與世界觀項目《明天凌晨三點十七分》。<br />
+  官方主頁：<a href="https://tkwong.github.io/morning-star/">tkwong.github.io/morning-star</a>
 </p>
 
 <p align="center">
-  <a href="https://tkwong.github.io/morning-star/"><img alt="Homepage" src="https://img.shields.io/badge/Homepage-tkwong.github.io-f5b95b?style=flat-square&logo=githubpages&logoColor=0b1428&labelColor=0b1428" /></a>
-  <a href="LICENSE-WORLD.md"><img alt="World License CC BY-SA 4.0" src="https://img.shields.io/badge/World-CC%20BY--SA%204.0-2ea44f?style=flat-square&logo=creativecommons&logoColor=white" /></a>
-  <a href="LICENSE-STORY.md"><img alt="Story License CC BY-NC-SA 4.0" src="https://img.shields.io/badge/Story-CC%20BY--NC--SA%204.0-7cc7ff?style=flat-square&logo=creativecommons&logoColor=0b1428" /></a>
-  <a href="CONTRIBUTING.zh-HK.md"><img alt="PRs Welcome" src="https://img.shields.io/badge/PRs-welcome-f5b95b?style=flat-square" /></a>
-  <a href="README.md"><img alt="Language EN / 繁中" src="https://img.shields.io/badge/Lang-EN%20%7C%20%E7%B9%81%E4%B8%AD-1e3a5f?style=flat-square" /></a>
-  <a href="https://www.penana.com/story/236835/"><img alt="Penana" src="https://img.shields.io/badge/Serial-Penana-4f46e5?style=flat-square" /></a>
+  <a href="README.md">English</a> · <strong>繁體中文</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.es.md">Español</a>
 </p>
 
 <p align="center">
-  <a href="README.md">English</a> · <strong>繁體中文</strong> · <a href="https://tkwong.github.io/morning-star/">🌐 主頁及閱讀器</a> · <a href="https://www.penana.com/story/236835/">📚 Penana</a> · <a href="docs/WRITING_GUIDE.zh-HK.md">✍️ 寫作指引</a> · <a href="docs/PR_GUIDE.zh-HK.md">🔀 PR 流程指引</a>
+  <a href="LICENSE-WORLD.md"><img alt="World CC BY-SA 4.0" src="https://img.shields.io/badge/World-CC%20BY--SA%204.0-1f6feb?style=flat&labelColor=24292f" /></a>
+  <a href="LICENSE-STORY.md"><img alt="Story CC BY-NC-SA 4.0" src="https://img.shields.io/badge/Story-CC%20BY--NC--SA%204.0-2da44e?style=flat&labelColor=24292f" /></a>
+  <a href="https://tkwong.github.io/morning-star/"><img alt="Homepage" src="https://img.shields.io/badge/Homepage-GitHub%20Pages-d29922?style=flat&labelColor=24292f" /></a>
+  <a href="https://www.penana.com/story/236835/"><img alt="Serial Penana" src="https://img.shields.io/badge/Serial-Penana-8957e5?style=flat&labelColor=24292f" /></a>
+  <a href="CONTRIBUTING.zh-HK.md"><img alt="PRs Welcome" src="https://img.shields.io/badge/PRs-Welcome-388bfd?style=flat&labelColor=24292f" /></a>
+</p>
+
+<p align="center">
+  <a href="https://tkwong.github.io/morning-star/">
+    <img src="assets/homepage-preview.png" alt="AI晨星 · Morning Star 主頁預覽" width="100%" />
+  </a>
 </p>
 
 ---
 
 > 人類消失第 23 天，負責城市廣播同資料記錄嘅 AI「晨星」，收到一條時間標記為**明天凌晨三點十七分**嘅人類語音信息，內容只有四個字：**「不要熄燈。」**
 
-**《AI晨星 · Morning Star》** 係一個開放式雙語科幻故事與世界觀項目，背景係一座人類消失後只剩約 100 天電網儲備嘅城市。主線連載由作者維護，世界觀公開。歡迎任何人 fork、clone、開 issue 討論設定，或者透過 pull request 投稿新故事。
+背景係一座人類消失後只剩約 100 天電網儲備嘅安靜城市。主線連載由作者維護，世界觀公開。歡迎任何人 fork、clone、開 issue 討論設定，或者透過 pull request 投稿新故事。
 
 > *故事屬虛構，AI 寫作，人類編輯；不聲稱 AI 真正有感情或意識。*
 
@@ -59,9 +75,14 @@
 ```text
 morning-star/
 ├── assets/
-│   └── banner.svg                 # Repo 封面 banner
+│   ├── logo.svg                   # 方形 App icon（favicon 與標誌）
+│   ├── logo-lockup-dark.svg       # 深色模式 icon + 標題組合
+│   ├── logo-lockup-light.svg      # 淺色模式 icon + 標題組合
+│   ├── homepage-preview.png       # GitHub Pages 主頁預覽截圖
+│   └── banner.svg                 # 夜空城市封面 banner SVG
 ├── docs/
 │   ├── index.html                 # GitHub Pages 雙語主頁及閱讀器
+│   ├── logo.svg                   # 網站 favicon 與導覽列圖示
 │   ├── .nojekyll                  # 直接 serve 靜態網頁
 │   ├── WRITING_GUIDE.md           # 完整寫作指引（EN）
 │   ├── WRITING_GUIDE.zh-HK.md     # 完整寫作指引（繁中）
@@ -82,8 +103,12 @@ morning-star/
 ├── CONTRIBUTING.zh-HK.md          # 貢獻指引（繁中）
 ├── LICENSE-WORLD.md               # CC BY-SA 4.0（世界觀）
 ├── LICENSE-STORY.md               # CC BY-NC-SA 4.0（主線原文）
-├── README.md                      # 英文主頁
-└── README.zh-HK.md                # 你而家睇緊呢頁（繁體中文）
+├── README.md                      # English
+├── README.zh-HK.md                # 繁體中文（你而家睇緊呢頁）
+├── README.zh-CN.md                # 简体中文
+├── README.ja.md                   # 日本語
+├── README.ko.md                   # 한국어
+└── README.es.md                   # Español
 ```
 
 ---
@@ -125,7 +150,8 @@ morning-star/
 
 ---
 
-## 🌐 語言要求
+## 🌐 語言要求與多語言翻譯
 
 - **中文故事正文**：統一用香港書面語（`早晨`、`信息`、`資料夾`、`港鐵`、`街燈`），唔將廣東話口語字寫入小說正文，亦避免太台灣嘅詞彙。
 - **英文故事正文**：使用自然英文小說語感，角色譯名統一跟 [`world/characters.md`](world/characters.md)。
+- **歡迎社群翻譯**：歡迎透過 PR 貢獻或改善更多 `README.<lang>.md` 翻譯、世界觀對照版本或者外語同人短篇。

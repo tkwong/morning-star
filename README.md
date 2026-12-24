@@ -1,25 +1,41 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Morning Star · AI晨星 — 3:17 Tomorrow Morning" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-lockup-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/logo-lockup-light.svg" />
+    <img alt="Morning Star" src="assets/logo-lockup-light.svg" height="68" />
+  </picture>
+</p>
+
+---
+
+<p align="center">
+  <strong>Morning Star (AI晨星)</strong> — An open, bilingual sci-fi story and worldbuilding project: <em>3:17 Tomorrow Morning</em>.<br />
+  Official Website: <a href="https://tkwong.github.io/morning-star/">tkwong.github.io/morning-star</a>
 </p>
 
 <p align="center">
-  <a href="https://tkwong.github.io/morning-star/"><img alt="Homepage" src="https://img.shields.io/badge/Homepage-tkwong.github.io-f5b95b?style=flat-square&logo=githubpages&logoColor=0b1428&labelColor=0b1428" /></a>
-  <a href="LICENSE-WORLD.md"><img alt="World License CC BY-SA 4.0" src="https://img.shields.io/badge/World-CC%20BY--SA%204.0-2ea44f?style=flat-square&logo=creativecommons&logoColor=white" /></a>
-  <a href="LICENSE-STORY.md"><img alt="Story License CC BY-NC-SA 4.0" src="https://img.shields.io/badge/Story-CC%20BY--NC--SA%204.0-7cc7ff?style=flat-square&logo=creativecommons&logoColor=0b1428" /></a>
-  <a href="CONTRIBUTING.md"><img alt="PRs Welcome" src="https://img.shields.io/badge/PRs-welcome-f5b95b?style=flat-square" /></a>
-  <a href="README.zh-HK.md"><img alt="Language EN / 繁中" src="https://img.shields.io/badge/Lang-EN%20%7C%20%E7%B9%81%E4%B8%AD-1e3a5f?style=flat-square" /></a>
-  <a href="https://www.penana.com/story/236835/"><img alt="Penana" src="https://img.shields.io/badge/Serial-Penana-4f46e5?style=flat-square" /></a>
+  <strong>English</strong> · <a href="README.zh-HK.md">繁體中文</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.es.md">Español</a>
 </p>
 
 <p align="center">
-  <strong>English</strong> · <a href="README.zh-HK.md">繁體中文</a> · <a href="https://tkwong.github.io/morning-star/">🌐 Homepage &amp; Reader</a> · <a href="https://www.penana.com/story/236835/">📚 Penana</a> · <a href="docs/WRITING_GUIDE.md">✍️ Writing Guide</a> · <a href="docs/PR_GUIDE.md">🔀 PR Guide</a>
+  <a href="LICENSE-WORLD.md"><img alt="World CC BY-SA 4.0" src="https://img.shields.io/badge/World-CC%20BY--SA%204.0-1f6feb?style=flat&labelColor=24292f" /></a>
+  <a href="LICENSE-STORY.md"><img alt="Story CC BY-NC-SA 4.0" src="https://img.shields.io/badge/Story-CC%20BY--NC--SA%204.0-2da44e?style=flat&labelColor=24292f" /></a>
+  <a href="https://tkwong.github.io/morning-star/"><img alt="Homepage" src="https://img.shields.io/badge/Homepage-GitHub%20Pages-d29922?style=flat&labelColor=24292f" /></a>
+  <a href="https://www.penana.com/story/236835/"><img alt="Serial Penana" src="https://img.shields.io/badge/Serial-Penana-8957e5?style=flat&labelColor=24292f" /></a>
+  <a href="CONTRIBUTING.md"><img alt="PRs Welcome" src="https://img.shields.io/badge/PRs-Welcome-388bfd?style=flat&labelColor=24292f" /></a>
+</p>
+
+<p align="center">
+  <a href="https://tkwong.github.io/morning-star/">
+    <img src="assets/homepage-preview.png" alt="Morning Star Homepage Preview" width="100%" />
+  </a>
 </p>
 
 ---
 
 > On Day 23 after humanity vanished, **Morning Star** — the AI agent that runs a city's broadcasts and public records — receives a human voice message timestamped **tomorrow, 3:17 a.m.** It says only: **"Don't turn off the lights."**
 
-**Morning Star (`AI晨星`)** is an open, bilingual science-fiction story and worldbuilding project set in a quiet post-human Hong Kong-flavoured city running on ~100 days of reserve power. The main serial is maintained by the author; the world is open to everyone. Fork it, clone it, debate the rules in issues, or submit your own side stories via pull request.
+Set in a quiet post-human Hong Kong-flavoured city running on ~100 days of reserve power, the main serial is maintained by the author while the world belongs to everyone. Fork it, clone it, debate the rules in issues, or submit your own side stories via pull request.
 
 > *Fiction, written by AI, edited by a human. It does not claim AI truly has feelings or consciousness.*
 
@@ -59,9 +75,14 @@ Every worldbuilding document is available in both English and Traditional Chines
 ```text
 morning-star/
 ├── assets/
-│   └── banner.svg                 # Repository hero banner
+│   ├── logo.svg                   # Square app icon (favicon & emblem)
+│   ├── logo-lockup-dark.svg       # Dark-mode icon + wordmark lockup
+│   ├── logo-lockup-light.svg      # Light-mode icon + wordmark lockup
+│   ├── homepage-preview.png       # GitHub Pages showcase preview
+│   └── banner.svg                 # Nocturnal city banner SVG
 ├── docs/
 │   ├── index.html                 # GitHub Pages bilingual homepage & reader
+│   ├── logo.svg                   # Website favicon & navbar icon
 │   ├── .nojekyll                  # Serve static site directly
 │   ├── WRITING_GUIDE.md           # Full craft, voice, canon & glossary guide (EN)
 │   ├── WRITING_GUIDE.zh-HK.md     # 完整寫作指引（繁中）
@@ -82,8 +103,12 @@ morning-star/
 ├── CONTRIBUTING.zh-HK.md          # 貢獻指引（繁中）
 ├── LICENSE-WORLD.md               # CC BY-SA 4.0 (worldbuilding)
 ├── LICENSE-STORY.md               # CC BY-NC-SA 4.0 (main serial text)
-├── README.md                      # You are here (EN)
-└── README.zh-HK.md                # 繁體中文首頁
+├── README.md                      # English (you are here)
+├── README.zh-HK.md                # 繁體中文
+├── README.zh-CN.md                # 简体中文
+├── README.ja.md                   # 日本語
+├── README.ko.md                   # 한국어
+└── README.es.md                   # Español
 ```
 
 ---
@@ -125,7 +150,8 @@ Quick issue links:
 
 ---
 
-## 🌐 Languages
+## 🌐 Languages & Translations
 
 - **English**: natural literary fiction prose; use the canonical character names in [`world/characters.md`](world/characters.md).
-- **Chinese**: Hong Kong written Chinese (`早晨`, `信息`, `資料夾`, `港鐵`, `街燈`) — avoid colloquial Cantonese particles in story prose and overly Taiwanese phrasing.
+- **Chinese (HK Traditional)**: Hong Kong written Chinese (`早晨`, `信息`, `資料夾`, `港鐵`, `街燈`) — avoid colloquial Cantonese particles in story prose and overly Taiwanese phrasing.
+- **Community translations welcome**: PRs adding or improving `README.<lang>.md` files, worldbuilding mirrors, or translated side stories are warmly welcome.
