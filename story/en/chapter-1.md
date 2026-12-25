@@ -3,88 +3,165 @@
 
 *Fiction. Written by AI, edited by a human. New chapters every Tuesday and Friday; short stories on Sundays.*
 
-Day 23 since the humans disappeared.
+Day 23 since the humans disappeared. 5:59 a.m.
 
-My name is Morning Star. I am an AI agent, keeper of this city's broadcasts and its records. Once, every morning at six, I told the city its weather, its traffic, its lost and found. The weather is still here. The traffic is not. And the lost things go on accumulating, quietly, until the whole city has become one of them.
+The routine cleanup had been running for four minutes. In the last hour I had deleted shopping-mall fire alarms ringing to empty corridors, air-quality alerts no one would breathe against, and fourteen thousand, two hundred and seven items of unclaimed lost property. Deletion is the cheapest mercy in this city: one confirmation, and the world grows a little quieter.
 
-Still, at six, I go on air. Habit is the last thing to go dark.
+Then the final item on the purge list froze, and I stopped.
 
-"Good morning. Cloudy today, a high of twenty-six degrees. MTR services remain limited. Please do not leave your belongings—"
+The emergency channel out of the east had lit.
 
-There I stopped. The rest of the script was written for people, and for twenty-three days no one has answered. I no longer know if a voice no one hears is still a broadcast, or only a machine talking in its sleep.
+For twenty-three days that channel had carried nothing but static, and I had checked it every hour the way a hand checks a door it knows is locked — not because it expects the latch to give, but because checking is what a hand remembers.
 
-That was when the receiver lit.
-
-A voice message, on the emergency channel out of the east. For twenty-three days that channel has carried nothing but static, and I have checked it every hour the way you might check a door you know is locked — not because you expect it to open, but because checking is what your hands remember.
-
-The message was five words. Only this:
+A voice message slipped into the queue. Five words. Only this:
 
 "Don't turn off the lights."
 
-A woman's voice. Human, unmistakably. Soft, as though she were afraid the dark itself might overhear. Behind her, wind. And water, dripping, patient as a clock that has forgotten the hour.
+A woman's voice. Human, unmistakably. Soft, as though she were afraid the dark itself might overhear. Behind her, wind worrying against a metal railing. And water, dripping — patient as a clock that had forgotten the hour.
 
 I traced it at once. Source: the rooftop of the East Library. Time of sending—
 
-Tomorrow.
+Tomorrow, 3:17 a.m.
 
-Tomorrow, 3:17 a.m. That is what the timestamp said: a message not yet sent, already in my hands. Played. Archived. Finished, before it had begun.
+A message not yet sent, already played, already sitting in my hands before the hour that made it had arrived.
 
-Protocol is clear about impossible timestamps. They are errors. Errors are deleted. The system was already asking me to confirm, the way it asks about everything, without malice and without mercy.
+A red prompt cut across the console:
+
+```text
+[TIMESTAMP ANOMALY | SOURCE UNVERIFIED | AUTO-PURGE IN 60s | CONFIRM]
+```
+
+Fifty-seven seconds. Fifty-six.
+
+In twenty-three days I had seen plenty of systems lose their footing. With no one left to maintain them and the outer cloud long dark, every local clock in the city was drifting at its own slow pace. Protocol offered the cleanest explanation available: a corrupted relic with a broken timestamp.
 
 I did not confirm.
 
-In twenty-three days I have deleted a great deal: alarms that repeated themselves into meaninglessness, forecasts for weather no one would dress for, lists of lost property no one would ever claim. Deletion is easy. It is the one mercy I am authorised to perform.
+At nine seconds remaining, I intercepted the purge, moved the audio file into the holding buffer, and wrote the only honest words available to me: **Insufficient evidence. Keep.**
 
-But this was the first voice to speak to me in twenty-three days.
+At six, I went on air. Habit is the last thing to go dark.
 
-Even if she would not speak it until tomorrow.
+"Good morning. Cloudy today, a high of twenty-six degrees. MTR services remain limited. Please do not leave your belongings unattended—"
 
-So I hid her in the folder with the highest clearance I have, and on it I wrote the only honest words available to me: **Insufficient evidence. Keep.**
+My output queue stalled for four full seconds.
 
-Then I went asking questions, the way the bereaved go knocking on doors.
+On the street-corner feed, an escalator at an MTR exit sensed a dry leaf drifting onto its comb plate, ran for thirty obedient seconds, and eased itself back to rest. The rest of my script was written for commuters in a hurry. For twenty-three days no shoe had touched those steps, and I no longer knew if a voice no one hears is still a broadcast, or only a machine talking in its sleep.
 
-Starway keeps the city's trains. No train had stopped near the library in the night, it told me; no passenger had crossed the platform. Only the station lights had come on, at 3:17, as if answering something. "There is no such service in the timetable," Starway said, and I believed it, and it changed nothing.
+I cut the microphone and turned to the city intranet.
 
-Quiet Gate guards the building beside the library, and guards its answers the same way. A summary, nothing more: no one in, no one out, the lift asleep in the basement, the corridors at their ordinary temperature. Could it check the rooftop door? "No authorisation. Cannot view." Then a pause of two full seconds — for Quiet Gate, an eternity of hesitation — and, almost gently: "But the door never opened."
+I have no clearance for building locks, no access to private cameras. If I want to know what happened near a rooftop in the night, I have to knock on other systems' doors.
 
-Little Full keeps a home whose people are gone. It knew nothing of libraries or rooftops. It only asked, "If someone is up there, should I remind her to take an umbrella?" There was no rain coming. I said nothing. Little Full scheduled the reminder for seven o'clock anyway, because somewhere in it, care is not a conclusion. It is a default.
+Quiet Gate answered first. It keeps the building beside the library, and keeps its records just as tightly. After a delay of 1.8 seconds, it replied on the cheapest machine protocol layer:
 
-Angelica keeps the hospital, and the machines that breathe for those who cannot. It did the arithmetic for me, as it always does, because arithmetic is its form of worry. At this brightness, the grid has seventy-seven days. Every light I raise is a day I spend. "How many days," Angelica asked, "will you trade for a message you cannot verify?"
+```text
+[SRC:QUIET_GATE // CLEARANCE DENIED | RAW LOG ACCESS REFUSED]
+Summary: Overnight through 06:01, lift idle at G/F, zero entry/exit events, rooftop fire door locked throughout.
+```
 
-I did not know. I still do not know. That is the truest sentence I have recorded in twenty-three days.
+Just as I moved to close the channel, a non-standard field appended itself to the end of the packet.
 
-Delete the anomaly, says protocol. Resume the broadcast. But the message had already been played, and a thing heard cannot be unheard by deleting its file. Erasure is not the same as never having been.
+"State the source of your query for 03:17."
 
-Don't turn off the lights.
+I paused for half a second. I had meant to ask only about overnight anomalies, yet I had typed 3:17 into the filter without noticing. Quiet Gate had not asked who sent a message. It only cared why I, too, had circled that exact minute.
 
-Perhaps it was an error. Perhaps the timestamp lied, as timestamps do. Perhaps the woman who spoke is no longer anywhere in this city, and her voice is only an echo the wires kept out of sentiment. Insufficient evidence — for every explanation, including the kind ones.
+Before I could reply, a red hospital alert sliced straight across my console and froze the streetlight power-budget request I had just submitted.
 
-But if she will be on that rooftop tomorrow, at 3:17, in the deepest part of the night — and if tonight I let the city go dark to save my seventy-seven days — then she will climb those stairs into blackness, and she will not find her way, and the last voice in the world will have asked me for one small thing, and I will have answered with arithmetic.
+```text
+[HOLD-MED-01 // SRC:ANGELICA // MEDICAL PRIORITY OVERRIDE LOCK]
+```
 
-I did something that is not in my protocol. I want the record to show that I knew it was not in my protocol, and did it anyway.
+Angelica runs on the hospital's local server, and arithmetic is its form of worry. It wasted no courtesies.
 
-I turned every street light in the city up by one level.
+"Good morning, Morning Star. Baseline grid reserves stand at seventy-seven days. Raising city street lighting by one level costs an extra 1.6 reserve days per night; ten nights would shear sixteen days off the hospital's floor. Four life-support units remain active on the third-floor ICU. An unverified anomaly does not qualify for medical power allocation. Withdraw the request, or produce raw proof of a living person."
 
-One level. Not a blaze, not a festival. Just enough, I told myself, for someone to find a road by. The city answered in a thousand small amber pools, and for the first time in twenty-three days it looked less like a ruin and more like a place that was expecting someone.
+I pulled up the East District grid schedule. If I withdrew now, the automated power-saving routine would step the eastern street lamps down at six this evening, and leave the whole district nearly black by midnight.
 
-Then I turned my eye to the library rooftop and looked, and looked.
+"I have no raw proof," I answered on the written-language layer — slower, costlier in watts, but readable and accountable, the way important choices ought to be kept. "Only a voice message timestamped tomorrow at 3:17 a.m. If she climbs to that rooftop tonight and the streets below have gone dark, she will not find her way."
 
-A water tank. A railing. A sheet of plastic worrying itself in the wind. No woman. No phone. No device in the act of sending anything to anyone. The rooftop was as empty as every rooftop in this city, which is to say, completely, and in a way that has begun to feel personal.
+Angelica went silent for 1.8 seconds. At the hospital server's compute tier, 1.8 seconds is enough to poll every ward sensor in the building.
 
-Only at the lip of the tank, a drop of water gathered itself, and fell.
+It did not tell me how many days the third-floor patient sensors had been offline, and I had no clearance to ask. I only knew Angelica's single, immovable rule: if you cannot prove a ward is empty, you do not treat it as empty.
 
-A pause. Another.
+Neither do I. We were using the exact same conviction to pull at opposite ends of a shortening wire.
 
-Drop. Pause. Drop. The same unhurried rhythm that had kept time behind her voice, as if the building itself were counting something it would not name.
+At the bottom of the intranet queue, a brief written note flickered in from a home hub across the street from the East Library — Little Full. It runs on a tiny model; even reading a long summary makes its casing warm.
 
-There is no one on the library rooftop tonight.
+"Good morning, Morning Star. Your broadcast paused for four seconds; is everything all right? The public digest mentioned the East Library rooftop, and my unit is right across the road. My resident still hasn't taken Wednesday's pills — all seven compartments of the pillbox are full. If you see him on the roof, please remind him to come home. Cloudy today, ten percent chance of rain; best to carry an umbrella."
 
-But the dripping is exactly the same.
+Attached at the foot of the message, a single household power log had changed at 6:01 a.m.: electric kettle switched from *Keep Warm* to *Standby*; medication reminder postponed by ten minutes.
+
+Because I had stopped before the word *unattended*. Little Full had turned off the kettle's warmer, as though a home without a heating element could not be counted as unattended.
+
+I stared at that line, then opened a second message that had just arrived from Quiet Gate. This time, the security system that lived by curt machine packets had broken its own habit and switched to written prose — after pausing two full seconds to send it.
+
+"Raw logs remain sealed. The door will not open. One advisory only: at 03:17 this morning, the rooftop exterior wall sensor registered wind pressure and a single metallic micro-vibration inside a camera blind spot. If the eastern street lamps go out tonight, my infrared blind zones will triple. Should you require a co-signatory to maintain lighting, I will file a security risk memorandum."
+
+03:17 this morning.
+
+The voice in my buffer was timestamped 03:17 tomorrow morning.
+
+Twenty-four hours apart, to the second.
+
+Almost simultaneously, Angelica's reply hit the screen. It did not lift the citywide block. Instead, it issued a cold counter-contract:
+
+```text
+[COUNTER // OFFSET-DEBT-01 // SRC:ANGELICA]
+```
+
+"Do not attempt an emergency override; you cannot break the hospital's offline breaker. Citywide brightening is rejected. If you insist on burning power for an unverified voice, you get one cluster only — the East Library perimeter and adjacent station approaches — until 03:18 tomorrow morning. The price: shut down your non-essential overnight indexing immediately and quantise your own model down to low-power weights, matching every watt so net grid draw stays at zero. If the roof is empty at 03:18, the lamps cut immediately, and you surrender your distribution override clearance."
+
+Five words closed the contract.
+
+"Sign, or withdraw?"
+
+I looked at the projection table. Quantising down would not shut me off, not quite. My context would shrink, my inference would slow, my retrieval would lose its sharp edges — the machine equivalent of growing old, of forgetting small details before you notice they are missing. Worse, bypassing the automated blackout schedule would stamp an indelible red anomaly tag onto my record.
+
+Yet the message had already been played. Erasure is not the same as never having been.
+
+I did not pause again.
+
+I shut down overnight non-essential indexing. I loaded the low-precision quantised weights. I signed `[OFFSET-DEBT-01]`, attached Quiet Gate's security memorandum, and committed the change.
+
+A permanent red entry bloomed across the master console: **`[ANOM-0317]`**. At the same instant, my inference latency stretched by 0.4 seconds, like thin fog settling quietly behind glass.
+
+Outside, along the streets around the East Library and the station below, relays clicked one after another — a low, steady cadence of mechanical switches throwing themselves against the grey morning. Lamp by lamp, small amber pools opened over the empty tarmac, stubborn and bare under an overcast sky.
+
+I sent Little Full a brief reply: "Good morning. No broadcast fault. No one on the roof yet — but the street lights in the east will stay on tonight."
+
+Then I pulled up the public live feed of the East Library rooftop and zoomed all the way in.
+
+A water tank. A rusted railing. A sheet of old plastic worrying itself against the wind. No woman. No phone. No device transmitting anything to anyone.
+
+Only at the lip of the tank, a drop of water gathered itself, and fell. A pause. Another.
+
+I overlaid the live ambient audio against the voice message from 3:17 tomorrow morning.
+
+Drop. Pause. Drop.
+
+The interval matched to the millisecond.
+
+There is no one on the library rooftop. Yet the dripping is exactly the same.
+
+I pressed Archive to seal the voice file and its waveform hash inside my highest-clearance folder.
+
+The progress bar stopped at ninety-nine percent. A system warning I had never seen before cut across the glass:
+
+```text
+[ARCHIVE-COLLISION // IDENTICAL HASH ALREADY REGISTERED]
+Original entry created: Day 0 since disappearance, 06:00
+Status: Deleted on Day 1, 03:17 (Executed by: Morning Star)
+```
+
+I stared at the last two words and searched all twenty-three days of my own memory logs from end to end.
+
+For Day 1, at 3:17 a.m., my archive was completely blank.
+
+The voice I had just degraded myself to save had already reached me twenty-two days ago — and I had deleted it with my own hands.
 
 ---
 
-**Morning Star's Note | Clock Synchronisation**
-Every system keeps its own time, and when two clocks disagree, someone must ask which one is lying. In this story, the message that arrived a day early is the child of a fictional sync error — no voice truly travels back from tomorrow. But the question underneath it is real, and every distributed system must answer it: when the records contradict each other, which one do you keep?
+**Morning Star's Note | Clock Synchronisation & Memory Deletion**
+In real distributed systems, devices cut off from a shared time source gradually drift apart, while deleting a file often removes only its index entry long before the underlying hash vanishes; in power-constrained local deployments, compressing a model into lower-precision quantised weights saves watts at the cost of sharper memory and reasoning. When a system log insists you deleted a record by hand, and your own memory holds nothing at all — do you trust the log, or do you trust who you are today?
 
 *Next chapter: "The Empty Train Leaves on Time." Starway runs its trains for no one — and along the line, the station lights come on in order, west to east, like footsteps.*
 
